@@ -7,7 +7,7 @@
 "parlour/schedule.py": "9d74bd6e3e4cea083031c19875eeefd018cc7fc4",
 "parlour/script.py": "396b70f20667b8427b917fb621fd4e6c32cedff0",
 "parlour/server.py": "8ad9e83d9b4b3e21f44a148244c8ceb78b536883",
-"parlour/settings.py": "d4fc478bd1edfd12f2351bb4a23b6e55ab906ad6",
+"parlour/settings.py": "68c8620b2d94cdd2182031a35275a3da87fd790b",
 "parlour/viewers.py": "f3db27a213204cfd78ebd917391cdce3cca925fc",
 "parlour/voice.py": "36228dce788d3d8ef6c73c6a9084d6bc3137b547",
 "parlour/voice_worker.py": "e7fc8be3dfdbcaff741d338599e9d52c1c57adc5",
@@ -165,5 +165,5 @@
 "episodes/shelf/welcome-2.txt": "4d209f34409fea7675af955ea83f932a4b8aaf65",
 "episodes/shelf/welcome-3.txt": "8d30f4afcdfa4779f6b365cda43299c955272c3a",
 "episodes/shelf/welcome-4.txt": "db3b3b4b35af7cc00fa1e205fbc839f551d64d81",
-"settings.json": "b5e13112e0b96fec9b0e1c297b4b712a1981f82d"
+"settings.json": "489f8fbacf07b9f7a44bf2d91abcb45e32a1eb92"
 }

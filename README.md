@@ -56,7 +56,7 @@ Copy a file from `episodes/pilot` into `episodes/mine`, change it and restart th
 
 ## Costs
 
-Without a Claude key the show is free. Readings come from the deck and her own lines. With one, each viewer gets a reading written for them and new segments keep arriving. `daily_usd` is a hard stop, set to 2 dollars, and half is kept for viewers.
+Without a Claude key the show is free. Readings come from the deck and her own lines. With one, each viewer gets a reading written for them by Haiku, the cheap model. `daily_usd` is a hard stop, set to 25 cents. `new_segments_per_day` is 0, because new episodes are written in the Claude app and arrive with updates. The show finds the keys REDACTED and Omar already use by itself; put a line for the key in `.env` to use another one, or an empty one to use none.
 
 ## Change it
 
