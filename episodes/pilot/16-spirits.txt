@@ -1,0 +1,22 @@
+kind: spirits
+memory: The spirits' closing notes included a cup in somebody's sink and nothing at all about Winston.
+gag: interrupt, winston
+
+LINDA (grand; look=up): The spirits have a few notes before we go. One at a time, please. Not you, Harold. You had the thunder.
+LINDA (plain): Somebody has left a cup in the sink. Wash it. Not tomorrow. The cup is suffering.
+* beat .8
+LINDA (warm): That thing you said at dinner, three weeks ago, that you think about in the shower. I asked around. Nobody remembers it.
+* beat .8
+LINDA (gossip): One of you is about to send a message. Read it again first. Take out the second paragraph. Now take out the first.
+* beat 1.2
+LINDA (dry): Now put the phone down.
+* beat 1
+LINDA (warm; look=cam): And somebody is doing much better than they think. They were very clear about that. Even Harold agreed, and Harold never agrees.
+* beat 1
+LINDA (suspicious; look=up): And Winston?
+* beat 2.4
+LINDA (dry; look=cam): They are looking at their shoes.
+* beat 1.4
+LINDA (warm; act=gesture): I am Miss Linda. This was a show, the cards are made of card, and you are going to be all right.
+LINDA (warm; act=lean): Lock the door. Forgive somebody small. And remember.
+LINDA (grand; look=cam; act=wave): Deh card don't lie, darling. People do.

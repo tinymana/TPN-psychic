@@ -1,0 +1,1986 @@
+[
+ {
+  "id": "fool",
+  "name": "The Fool",
+  "arcana": "major",
+  "suit": null,
+  "number": "0",
+  "symbolism": "A traveler at the edge of a cliff, a small bag, a little dog, the morning sun",
+  "upright": "New beginnings, trust, a leap taken with a light heart",
+  "reversed": "Carelessness, a leap taken with closed eyes, a start that keeps being put off",
+  "interpretations": {
+   "love": {
+    "upright": "Somebody is about to make you feel sixteen again. Enjoy it, but keep your own house key.",
+    "reversed": "You packed for this romance before you were invited."
+   },
+   "career": {
+    "upright": "A fresh start is calling you, and it did not ask for five years of experience.",
+    "reversed": "Do not quit on a Monday because a video told you to. Make the plan first."
+   },
+   "growth": {
+    "upright": "You are allowed to be a beginner. Everybody who is good at something was embarrassing first.",
+    "reversed": "You keep standing at the edge describing the view. Step back or step off, but pick one."
+   }
+  }
+ },
+ {
+  "id": "magician",
+  "name": "The Magician",
+  "arcana": "major",
+  "suit": null,
+  "number": "I",
+  "symbolism": "A raised wand, one hand to the sky and one to the earth, the four suits laid out on a table",
+  "upright": "Skill, willpower, having everything you need already",
+  "reversed": "Tricks, wasted talent, somebody who talks better than they do",
+  "interpretations": {
+   "love": {
+    "upright": "The charm is real and so is the effort. Watch the hands, though. Always watch the hands.",
+    "reversed": "That smooth talk has been used before. I can see the wear on it."
+   },
+   "career": {
+    "upright": "Every tool you need is already on your table, under the things you are using to avoid it.",
+    "reversed": "Somebody in that office is performing work. Very different from doing it."
+   },
+   "growth": {
+    "upright": "You have the gift. Now the gift would like you to get up before noon.",
+    "reversed": "You know how to do this. You are pretending you don't because then nobody can ask."
+   }
+  }
+ },
+ {
+  "id": "priestess",
+  "name": "The High Priestess",
+  "arcana": "major",
+  "suit": null,
+  "number": "II",
+  "symbolism": "A veiled woman between two pillars, a scroll in her lap, the moon at her feet",
+  "upright": "Intuition, secrets, quiet knowledge",
+  "reversed": "Ignored instincts, gossip, a secret that wants out",
+  "interpretations": {
+   "love": {
+    "upright": "You already know. You knew before you sat down. You just wanted company while knowing it.",
+    "reversed": "Your stomach has been sending you letters about this person and you have not opened one."
+   },
+   "career": {
+    "upright": "Say less in that meeting. Let them wonder what you know.",
+    "reversed": "Somebody is keeping information to themselves, and it is making the whole place slow."
+   },
+   "growth": {
+    "upright": "Be quiet for ten minutes a day. Your own good sense has been trying to get a word in.",
+    "reversed": "You asked six friends and a card reader. At some point, ask yourself."
+   }
+  }
+ },
+ {
+  "id": "empress",
+  "name": "The Empress",
+  "arcana": "major",
+  "suit": null,
+  "number": "III",
+  "symbolism": "A crowned woman in a garden, ripe wheat, a river, a heart-shaped shield",
+  "upright": "Care, abundance, comfort, things growing",
+  "reversed": "Giving too much, neglecting yourself, smothering",
+  "interpretations": {
+   "love": {
+    "upright": "This one has warmth in it. Feed it, and let it feed you back.",
+    "reversed": "You are raising a full-grown adult. He has a mother. Send him back to her."
+   },
+   "career": {
+    "upright": "Something you planted is coming up. Water it and stop digging to check.",
+    "reversed": "You look after everybody in that building. Who is looking after you?"
+   },
+   "growth": {
+    "upright": "Eat something proper. Open a window. The universe can wait until you have had soup.",
+    "reversed": "You pour for everyone and then wonder why the pot is light."
+   }
+  }
+ },
+ {
+  "id": "emperor",
+  "name": "The Emperor",
+  "arcana": "major",
+  "suit": null,
+  "number": "IV",
+  "symbolism": "A bearded king on a stone throne, ram heads on the arms, bare mountains behind",
+  "upright": "Structure, authority, protection, keeping your word",
+  "reversed": "Control, stubbornness, rules for the sake of rules",
+  "interpretations": {
+   "love": {
+    "upright": "Steady. This is somebody who reads the lease. Do not be bored by reliable.",
+    "reversed": "If they need to know where you are every hour, that is a warden."
+   },
+   "career": {
+    "upright": "Take charge of it. You have been waiting for permission from people who are also waiting.",
+    "reversed": "Somebody likes the big chair more than the work that comes with it."
+   },
+   "growth": {
+    "upright": "Make the rule and keep the rule. Even a small one. Even the one about the phone in the bed.",
+    "reversed": "You are very strict with yourself about the wrong things."
+   }
+  }
+ },
+ {
+  "id": "hierophant",
+  "name": "The Hierophant",
+  "arcana": "major",
+  "suit": null,
+  "number": "V",
+  "symbolism": "A teacher between two pillars, two crossed keys, two students kneeling",
+  "upright": "Tradition, teaching, doing it the proper way",
+  "reversed": "Breaking with custom, advice that no longer fits, questioning the rules",
+  "interpretations": {
+   "love": {
+    "upright": "Somebody here wants to do it the old-fashioned way. Meet the family. Wear the good shoes.",
+    "reversed": "You are dating by your auntie's rules, and your auntie has been single since the fax machine."
+   },
+   "career": {
+    "upright": "Find the person who has done this for thirty years and buy them lunch.",
+    "reversed": "We have always done it this way, they said, standing in the puddle."
+   },
+   "growth": {
+    "upright": "There is wisdom in the old ways. There is also dust. Learn which is which.",
+    "reversed": "You may thank the tradition, kiss it on the cheek, and not do it."
+   }
+  }
+ },
+ {
+  "id": "lovers",
+  "name": "The Lovers",
+  "arcana": "major",
+  "suit": null,
+  "number": "VI",
+  "symbolism": "Two figures beneath an angel, a tree of flame, a tree with a snake in it",
+  "upright": "Love, a true choice, values that match",
+  "reversed": "A mismatch, a choice avoided, loving the idea of someone",
+  "interpretations": {
+   "love": {
+    "upright": "Now that is a card. There is a real connection here, and a real decision attached to it.",
+    "reversed": "You love the person they described on the first date. Have you met the other one?"
+   },
+   "career": {
+    "upright": "Choose the work that matches who you are, and not only the one with the nice chairs.",
+    "reversed": "Two bosses, two answers, one of you. Make somebody pick."
+   },
+   "growth": {
+    "upright": "Every yes is a no to something else. So say it like you mean it.",
+    "reversed": "You are trying to keep every door open, and now the house is cold."
+   }
+  }
+ },
+ {
+  "id": "chariot",
+  "name": "The Chariot",
+  "arcana": "major",
+  "suit": null,
+  "number": "VII",
+  "symbolism": "A driver under a starry canopy, two sphinxes pulling different ways",
+  "upright": "Determination, victory through focus, moving forward",
+  "reversed": "Losing the reins, rushing, pulling in two directions",
+  "interpretations": {
+   "love": {
+    "upright": "Somebody is coming toward you at speed. Make sure they know where they are going.",
+    "reversed": "One of you is driving to the wedding and the other is looking for parking."
+   },
+   "career": {
+    "upright": "Pick one road and go. You will pass people who are still choosing a lane.",
+    "reversed": "You are working very hard in two opposite directions. It looks like standing still."
+   },
+   "growth": {
+    "upright": "Put both hands on the wheel of your own life. And signal.",
+    "reversed": "Slow down. Nobody is chasing you but you."
+   }
+  }
+ },
+ {
+  "id": "strength",
+  "name": "Strength",
+  "arcana": "major",
+  "suit": null,
+  "number": "VIII",
+  "symbolism": "A calm woman with her hands on a lion, an endless loop above her head",
+  "upright": "Patience, gentle courage, quiet power",
+  "reversed": "Self-doubt, a short temper, forgetting your own strength",
+  "interpretations": {
+   "love": {
+    "upright": "Patience is winning here. You have a lion at home, and somehow it fetches.",
+    "reversed": "You have been calling it keeping the peace. It is only you keeping it."
+   },
+   "career": {
+    "upright": "The loud one is not the strong one. They are about to notice that.",
+    "reversed": "You could do this in your sleep, and you are apologizing while you do it awake."
+   },
+   "growth": {
+    "upright": "You have survived every single one of your worst days. That is a perfect record.",
+    "reversed": "Be as kind to yourself as you are to people who do not return your calls."
+   }
+  }
+ },
+ {
+  "id": "hermit",
+  "name": "The Hermit",
+  "arcana": "major",
+  "suit": null,
+  "number": "IX",
+  "symbolism": "An old man on a mountain with a lantern, a star shining inside it",
+  "upright": "Reflection, time alone, inner guidance",
+  "reversed": "Loneliness, hiding, refusing good advice",
+  "interpretations": {
+   "love": {
+    "upright": "Take some time for yourself. The right one will not mind waiting, and the wrong one will reveal himself by Tuesday.",
+    "reversed": "That is enough cave. Come outside. Wear something with a button."
+   },
+   "career": {
+    "upright": "Close the door and think. The answer is in the quiet, under the emails.",
+    "reversed": "You are doing it all by yourself and calling it standards. Ask for help."
+   },
+   "growth": {
+    "upright": "Walk without the phone. I know. I felt you flinch.",
+    "reversed": "Being alone is good. Being missing is something else. Call a friend back."
+   }
+  }
+ },
+ {
+  "id": "wheel",
+  "name": "Wheel of Fortune",
+  "arcana": "major",
+  "suit": null,
+  "number": "X",
+  "symbolism": "A great golden wheel, strange creatures riding up and down it",
+  "upright": "Change, cycles, luck turning",
+  "reversed": "Bad timing, resisting change, the same lesson again",
+  "interpretations": {
+   "love": {
+    "upright": "The wheel is turning. Something that was stuck is about to move. Hold your drink.",
+    "reversed": "Same man, different shirt. You have dated this one before, darling. Look closer."
+   },
+   "career": {
+    "upright": "A change is coming that you did not arrange. Dust off your good shoes.",
+    "reversed": "This is a slow season. Seasons end. That is the whole idea of them."
+   },
+   "growth": {
+    "upright": "What goes around is currently going around. Be good while it passes your house.",
+    "reversed": "If the lesson keeps coming back, it is because you keep signing for the package."
+   }
+  }
+ },
+ {
+  "id": "justice",
+  "name": "Justice",
+  "arcana": "major",
+  "suit": null,
+  "number": "XI",
+  "symbolism": "A robed judge with a sword in one hand and scales in the other",
+  "upright": "Fairness, truth, cause and effect",
+  "reversed": "Unfairness, dodging responsibility, a truth delayed",
+  "interpretations": {
+   "love": {
+    "upright": "Be honest and expect honesty. If that frightens somebody, you have your answer.",
+    "reversed": "You are keeping score in this relationship. And you are losing at your own game."
+   },
+   "career": {
+    "upright": "Read the thing before you sign the thing. All of it. The small letters are small on purpose.",
+    "reversed": "Somebody took the credit and left you the crumbs. Write it down, with dates."
+   },
+   "growth": {
+    "upright": "The scales are coming level. Make sure you like what is on your side.",
+    "reversed": "You have been the judge, the jury and the defendant. Take the day off."
+   }
+  }
+ },
+ {
+  "id": "hanged",
+  "name": "The Hanged Man",
+  "arcana": "major",
+  "suit": null,
+  "number": "XII",
+  "symbolism": "A man hanging calmly by one foot from a living tree, light around his head",
+  "upright": "A pause, a new angle, letting go",
+  "reversed": "Stalling, a sacrifice nobody asked for, being stuck",
+  "interpretations": {
+   "love": {
+    "upright": "Wait. I know you hate that word. Look at it upside down and see what falls out of its pockets.",
+    "reversed": "You are waiting for him to change. He is waiting for lunch."
+   },
+   "career": {
+    "upright": "Nothing is moving, and that is useful. See the thing from where you are hanging.",
+    "reversed": "This delay has your fingerprints on it."
+   },
+   "growth": {
+    "upright": "Let go of the rope you are pulling. See how nice your hands feel.",
+    "reversed": "You have been suffering politely and nobody has noticed. Come down from there."
+   }
+  }
+ },
+ {
+  "id": "death",
+  "name": "Death",
+  "arcana": "major",
+  "suit": null,
+  "number": "XIII",
+  "symbolism": "A skeleton in armor on a white horse, the sun rising between two towers",
+  "upright": "An ending that makes room, transformation. It isn't about anybody dying",
+  "reversed": "Clinging to what's over, fear of change",
+  "interpretations": {
+   "love": {
+    "upright": "Calm down. This card means change. Something is finished, and something better needs the closet space.",
+    "reversed": "It is over. You have been watering a plastic plant."
+   },
+   "career": {
+    "upright": "One chapter is closing. Keep the good pen and leave the rest.",
+    "reversed": "You have outgrown that job and you are walking around in it like tight shoes."
+   },
+   "growth": {
+    "upright": "Put down who you used to be. Say thank you. Do not go back for the coat.",
+    "reversed": "You are holding a funeral for that old life every weekend. Let the poor thing rest."
+   }
+  }
+ },
+ {
+  "id": "temperance",
+  "name": "Temperance",
+  "arcana": "major",
+  "suit": null,
+  "number": "XIV",
+  "symbolism": "An angel pouring water between two cups, one foot on land and one in the stream",
+  "upright": "Balance, patience, blending things well",
+  "reversed": "Excess, impatience, one thing taking all the space",
+  "interpretations": {
+   "love": {
+    "upright": "A little from you, a little from them, and nobody is pouring alone. Very nice.",
+    "reversed": "One of you is doing the pouring and the other one is the floor."
+   },
+   "career": {
+    "upright": "Slow and even. You will get there, and you will still like people when you arrive.",
+    "reversed": "You have worked through lunch so often your sandwich has filed a complaint."
+   },
+   "growth": {
+    "upright": "Moderation. I am sorry. I was hoping for something more exciting as well.",
+    "reversed": "Too much of something. You know what it is. You smiled when I said it."
+   }
+  }
+ },
+ {
+  "id": "devil",
+  "name": "The Devil",
+  "arcana": "major",
+  "suit": null,
+  "number": "XV",
+  "symbolism": "A horned figure over two people in loose chains they could lift off",
+  "upright": "Temptation, habit, a chain you could take off",
+  "reversed": "Breaking free, seeing a bad pattern clearly",
+  "interpretations": {
+   "love": {
+    "upright": "The chemistry is tremendous. So is the chemistry in a house fire.",
+    "reversed": "You are getting free of that one. Good. Block the number and the cousin's number."
+   },
+   "career": {
+    "upright": "You are staying for the snacks. Look at the chain. It is not even locked.",
+    "reversed": "You have finally seen what that place was costing you. Keep seeing it."
+   },
+   "growth": {
+    "upright": "That little habit is sitting in your chair, wearing your slippers.",
+    "reversed": "You put it down. I am proud of you. Do not pick it up to check if it is still heavy."
+   }
+  }
+ },
+ {
+  "id": "tower",
+  "name": "The Tower",
+  "arcana": "major",
+  "suit": null,
+  "number": "XVI",
+  "symbolism": "A tall tower struck by lightning, its crown flying off, two people leaping clear",
+  "upright": "Sudden change, a truth that knocks things down",
+  "reversed": "A change avoided or delayed, a narrow escape",
+  "interpretations": {
+   "love": {
+    "upright": "Oh. Well. Something is coming down, and it was leaning before you got there.",
+    "reversed": "You have seen the cracks. You hung a picture over them."
+   },
+   "career": {
+    "upright": "A surprise is coming to that workplace. Keep your favorite mug at home.",
+    "reversed": "You dodged something. You may never know what. Buy yourself a cake."
+   },
+   "growth": {
+    "upright": "Let it fall. You were only living on one floor of it anyway.",
+    "reversed": "You are holding up a wall that wants to come down. Your arms are tired. Move."
+   }
+  }
+ },
+ {
+  "id": "star",
+  "name": "The Star",
+  "arcana": "major",
+  "suit": null,
+  "number": "XVII",
+  "symbolism": "A woman pouring water under one great star and seven small ones",
+  "upright": "Hope, healing, calm after trouble",
+  "reversed": "Lost faith, discouragement, forgetting to look up",
+  "interpretations": {
+   "love": {
+    "upright": "After all that, some peace. Somebody is going to be gentle with you. Let them.",
+    "reversed": "Do not give up because of three bad dinners. They were only dinners."
+   },
+   "career": {
+    "upright": "The thing you quietly hope for is not silly. Say it out loud to one person.",
+    "reversed": "You are tired, so everything looks finished. Rest first, then decide."
+   },
+   "growth": {
+    "upright": "You made it through the loud part. Breathe. Look how many of you are still here.",
+    "reversed": "The stars are still up there, darling. It is cloudy, that is all."
+   }
+  }
+ },
+ {
+  "id": "moon",
+  "name": "The Moon",
+  "arcana": "major",
+  "suit": null,
+  "number": "XVIII",
+  "symbolism": "A moon with a sleeping face, a dog and a wolf, a path between two towers",
+  "upright": "Dreams, uncertainty, things that look different in the dark",
+  "reversed": "Confusion lifting, a fear shrinking, a truth coming out",
+  "interpretations": {
+   "love": {
+    "upright": "You do not have the whole story. Do not write the ending at two in the morning.",
+    "reversed": "The fog is clearing. You will not love everything you see, but at least you will see it."
+   },
+   "career": {
+    "upright": "Something is unclear on purpose. Ask the plain question, and watch who coughs.",
+    "reversed": "You will find out this week what that meeting was really about. Snacks, mostly."
+   },
+   "growth": {
+    "upright": "Not every feeling is a fact. Some of them are just hungry.",
+    "reversed": "That thing you were afraid of was a coat on a chair."
+   }
+  }
+ },
+ {
+  "id": "sun",
+  "name": "The Sun",
+  "arcana": "major",
+  "suit": null,
+  "number": "XIX",
+  "symbolism": "A smiling sun, a child on a white horse, sunflowers over a wall",
+  "upright": "Joy, success, warmth, clear days",
+  "reversed": "Joy delayed, pessimism, forgetting to enjoy it",
+  "interpretations": {
+   "love": {
+    "upright": "Oh, this is lovely. I am almost annoyed. Enjoy it and do not go looking for the catch.",
+    "reversed": "The sun is out and you are inside reading his old messages."
+   },
+   "career": {
+    "upright": "They are going to see what you can do. Try not to look surprised.",
+    "reversed": "You did well, and then you spent an hour on the one thing that went wrong."
+   },
+   "growth": {
+    "upright": "Good news, and you did not even have to earn it by suffering. Take it.",
+    "reversed": "Happiness called. You let it go to voicemail because you did not know the number."
+   }
+  }
+ },
+ {
+  "id": "judgement",
+  "name": "Judgement",
+  "arcana": "major",
+  "suit": null,
+  "number": "XX",
+  "symbolism": "An angel with a trumpet, people rising with their arms open",
+  "upright": "A wake-up call, forgiveness, answering a calling",
+  "reversed": "Harsh self-criticism, ignoring the call",
+  "interpretations": {
+   "love": {
+    "upright": "It is time to have the conversation. The real one, with the television off.",
+    "reversed": "You forgave them already. Now do you, and then we can all go home."
+   },
+   "career": {
+    "upright": "You are being called to something. It keeps ringing. Pick up.",
+    "reversed": "You heard the alarm, darling. You have been pressing snooze since spring."
+   },
+   "growth": {
+    "upright": "Look back once, honestly, and then turn around. That is all the looking back you need.",
+    "reversed": "You are still punishing yourself for something nobody else remembers."
+   }
+  }
+ },
+ {
+  "id": "world",
+  "name": "The World",
+  "arcana": "major",
+  "suit": null,
+  "number": "XXI",
+  "symbolism": "A dancer inside a wreath, four creatures watching from the corners",
+  "upright": "Completion, wholeness, arriving",
+  "reversed": "Loose ends, a finish line that keeps moving",
+  "interpretations": {
+   "love": {
+    "upright": "This is the full circle. You are whole by yourself, and that is exactly why it works.",
+    "reversed": "One conversation is unfinished, and it is sitting between you like a third person."
+   },
+   "career": {
+    "upright": "You finished it. Stand there a moment. Let somebody clap.",
+    "reversed": "It is ninety percent done and you are hiding from the other ten."
+   },
+   "growth": {
+    "upright": "You are exactly where you were trying to get to last year. Look around.",
+    "reversed": "Finish the thing, darling. Any of the things."
+   }
+  }
+ },
+ {
+  "id": "cups-1",
+  "name": "Ace of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "1",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A cup overflowing into a still pool, a dove above it",
+  "upright": "New love, an open heart, feelings beginning",
+  "reversed": "Feelings held back, an empty cup, love turned away",
+  "interpretations": {
+   "love": {
+    "upright": "A new feeling is arriving. It did not call first. Let it in anyway.",
+    "reversed": "Your heart has the lights off and is pretending nobody is home."
+   },
+   "career": {
+    "upright": "You could love this work. Imagine. People do it.",
+    "reversed": "You have nothing left to pour out there. Go home and fill up."
+   },
+   "growth": {
+    "upright": "Say the soft thing. It will not kill you. I checked.",
+    "reversed": "You are keeping it all in a very small cup with a lid on it."
+   }
+  }
+ },
+ {
+  "id": "cups-2",
+  "name": "Two of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "2",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "Two people raising their cups to one another",
+  "upright": "Partnership, attraction, meeting as equals",
+  "reversed": "Imbalance, a quarrel, a break in the bond",
+  "interpretations": {
+   "love": {
+    "upright": "Two people, two cups, nobody holding both. That is how it is supposed to look.",
+    "reversed": "You two are having two different relationships in the same kitchen."
+   },
+   "career": {
+    "upright": "A good partner is coming. The kind who answers messages.",
+    "reversed": "That partnership has one partner in it."
+   },
+   "growth": {
+    "upright": "Let somebody meet you halfway. You do not get extra points for walking the whole road.",
+    "reversed": "Make up with yourself first. You two have not been speaking."
+   }
+  }
+ },
+ {
+  "id": "cups-3",
+  "name": "Three of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "3",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "Three friends dancing with their cups held high",
+  "upright": "Friendship, celebration, good company",
+  "reversed": "Gossip, overdoing it, a friend left out",
+  "interpretations": {
+   "love": {
+    "upright": "Your friends know something about this one. Ask them. Then actually listen.",
+    "reversed": "Three is a lovely number for friends. Count the people in this romance for me."
+   },
+   "career": {
+    "upright": "Celebrate the small win. With cake. I am very serious about the cake.",
+    "reversed": "Less gossip by the kettle. One of them is repeating it."
+   },
+   "growth": {
+    "upright": "Call your people. The funny one first.",
+    "reversed": "You have been to the party. The party has been to you. Drink some water."
+   }
+  }
+ },
+ {
+  "id": "cups-4",
+  "name": "Four of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "4",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A bored man under a tree, ignoring a cup held out to him",
+  "upright": "Boredom, missing what's offered, turning inward",
+  "reversed": "Waking up, noticing a chance, saying yes again",
+  "interpretations": {
+   "love": {
+    "upright": "Somebody is being nice to you right now, and you are looking over their shoulder.",
+    "reversed": "You are finally looking up. Good. They have been waving for a month."
+   },
+   "career": {
+    "upright": "An offer is sitting right there. You are sulking in front of it.",
+    "reversed": "You are ready to care again. Start before you talk yourself out of it."
+   },
+   "growth": {
+    "upright": "You are not tired. You are bored, and it is wearing tired's clothes.",
+    "reversed": "Welcome back. We kept your seat."
+   }
+  }
+ },
+ {
+  "id": "cups-5",
+  "name": "Five of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "5",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A cloaked figure staring at three spilled cups, two still standing behind",
+  "upright": "Regret, loss, looking only at what spilled",
+  "reversed": "Acceptance, moving on, turning around",
+  "interpretations": {
+   "love": {
+    "upright": "Three cups fell down. Turn around, darling. Two are still standing.",
+    "reversed": "You cried, you washed your face, and you got up. I see you."
+   },
+   "career": {
+    "upright": "It did not work. All right. What is still on the table?",
+    "reversed": "You have stopped telling that story about the old job. Everybody is grateful."
+   },
+   "growth": {
+    "upright": "You are allowed to be sad about it. You are not allowed to move in.",
+    "reversed": "You have turned around. Now walk."
+   }
+  }
+ },
+ {
+  "id": "cups-6",
+  "name": "Six of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "6",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A child handing over a cup full of flowers in an old courtyard",
+  "upright": "Memories, kindness, the past returning",
+  "reversed": "Stuck in the past, rose-tinted glasses",
+  "interpretations": {
+   "love": {
+    "upright": "Somebody from before is thinking about before. That is all it is, until they say so.",
+    "reversed": "You miss who you were then. That is a different thing from missing him."
+   },
+   "career": {
+    "upright": "An old contact will be useful. Be nice. You owe them a phone call.",
+    "reversed": "It was not better back then. You were just younger and nobody had email."
+   },
+   "growth": {
+    "upright": "Do something you loved when you were nine. Nobody has to know.",
+    "reversed": "Memory is a lovely place to visit. Check out is at eleven."
+   }
+  }
+ },
+ {
+  "id": "cups-7",
+  "name": "Seven of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "7",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "Seven cups in a cloud, each holding a different dream",
+  "upright": "Choices, daydreams, wishful thinking",
+  "reversed": "Clarity, choosing one thing, a fantasy popping",
+  "interpretations": {
+   "love": {
+    "upright": "You have seven options, and four of them are imaginary.",
+    "reversed": "You have stopped dreaming about what he could be. Look at what he is. He is late."
+   },
+   "career": {
+    "upright": "So many ideas. Pick one and be boring about it for a month.",
+    "reversed": "You have made up your mind. Do not ask anyone else. They will only open it again."
+   },
+   "growth": {
+    "upright": "A wish is a start. Then it needs shoes.",
+    "reversed": "The fog has gone and there is only one cup. It was always that one."
+   }
+  }
+ },
+ {
+  "id": "cups-8",
+  "name": "Eight of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "8",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A figure walking away from eight stacked cups beneath a watching moon",
+  "upright": "Walking away, looking for something deeper",
+  "reversed": "Afraid to leave, drifting, going back again",
+  "interpretations": {
+   "love": {
+    "upright": "You can love it and still leave it. Take the good blanket.",
+    "reversed": "You have left three times. Your coat does not believe you any more."
+   },
+   "career": {
+    "upright": "It is fine there. Fine is not what you asked for, is it?",
+    "reversed": "You have one foot out of the door, and the door is getting tired."
+   },
+   "growth": {
+    "upright": "Walk toward the quiet thing you want. Nobody has to clap.",
+    "reversed": "You know the way out. You keep stopping to water the plants."
+   }
+  }
+ },
+ {
+  "id": "cups-9",
+  "name": "Nine of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "9",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A contented figure with folded arms before nine shining cups",
+  "upright": "A wish granted, contentment, comfort",
+  "reversed": "Smugness, wanting more, a wish that didn't fit",
+  "interpretations": {
+   "love": {
+    "upright": "A wish is in this card. Be careful how you word it. The universe is very literal.",
+    "reversed": "You got what you asked for. Next time, ask for somebody who calls."
+   },
+   "career": {
+    "upright": "You have earned that satisfied look. Wear it for a day or two.",
+    "reversed": "You have enough. You are looking in the neighbour's window."
+   },
+   "growth": {
+    "upright": "This is the wish card. Whatever you were thinking just then, I saw it.",
+    "reversed": "Count what you have. Out loud. It takes longer than you think."
+   }
+  }
+ },
+ {
+  "id": "cups-10",
+  "name": "Ten of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "10",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A family beneath a rainbow of ten cups",
+  "upright": "Harmony, home, lasting happiness",
+  "reversed": "Family friction, a picture-perfect front",
+  "interpretations": {
+   "love": {
+    "upright": "Home. That is what this card says. Whatever home looks like for you.",
+    "reversed": "It is beautiful in the photographs. How is it in the car?"
+   },
+   "career": {
+    "upright": "Go home on time. Somebody there likes you better than they do.",
+    "reversed": "You have brought that job home, and it is sitting at the table, chewing."
+   },
+   "growth": {
+    "upright": "Your people are your people. Even that one.",
+    "reversed": "Every family has a thing nobody mentions. Somebody is about to mention it."
+   }
+  }
+ },
+ {
+  "id": "cups-page",
+  "name": "Page of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "Page",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A young dreamer surprised by a fish popping out of a cup",
+  "upright": "A sweet message, imagination, a tender surprise",
+  "reversed": "Moodiness, silliness at the wrong time, a blocked dream",
+  "interpretations": {
+   "love": {
+    "upright": "A sweet message is on its way. It may contain a little drawing of a fish.",
+    "reversed": "That is a very sensitive person with a very short attention span."
+   },
+   "career": {
+    "upright": "The odd idea is the good one. Yes, that one, with the fish.",
+    "reversed": "Somebody is taking a small comment very personally. Check the mirror first."
+   },
+   "growth": {
+    "upright": "Let yourself be surprised. You have been organizing it out of your life.",
+    "reversed": "You stopped making things. Start again, badly."
+   }
+  }
+ },
+ {
+  "id": "cups-knight",
+  "name": "Knight of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "Knight",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A knight on a slow white horse, holding a cup out like an invitation",
+  "upright": "Romance, charm, an offer from the heart",
+  "reversed": "Empty promises, moodiness, charm without follow-through",
+  "interpretations": {
+   "love": {
+    "upright": "Here comes somebody with flowers. Ask where he is parked and whose flowers they are.",
+    "reversed": "He writes beautiful messages and does not own a calendar."
+   },
+   "career": {
+    "upright": "An invitation is coming. Dress for it in your mind today.",
+    "reversed": "That was a lovely speech. Was there a date in it? A number? Anything?"
+   },
+   "growth": {
+    "upright": "Follow the feeling, but let your good sense hold the map.",
+    "reversed": "You are in love with beginnings. Try a middle."
+   }
+  }
+ },
+ {
+  "id": "cups-queen",
+  "name": "Queen of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "Queen",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A queen by the sea gazing into an ornate closed cup",
+  "upright": "Compassion, deep feeling, good listening",
+  "reversed": "Overwhelm, taking on everyone's feelings",
+  "interpretations": {
+   "love": {
+    "upright": "You love deeply and you listen well. Do not waste that on somebody who says k.",
+    "reversed": "You are feeling his feelings for him. Give them back."
+   },
+   "career": {
+    "upright": "You can read a room. Trust the reading.",
+    "reversed": "You are the office's therapist, darling, and they are not paying the rate."
+   },
+   "growth": {
+    "upright": "Be soft. It takes more nerve than the other thing.",
+    "reversed": "You took on everybody's weather. No wonder you are raining."
+   }
+  }
+ },
+ {
+  "id": "cups-king",
+  "name": "King of Cups",
+  "arcana": "minor",
+  "suit": "Cups",
+  "number": "King",
+  "element": "Water",
+  "domain": "feelings, love and family",
+  "symbolism": "A calm king on a throne that floats on a rough sea",
+  "upright": "Emotional balance, calm, kind leadership",
+  "reversed": "Bottled-up feelings, coldness, sulking",
+  "interpretations": {
+   "love": {
+    "upright": "Someone steady. The sea is jumping about, and this one is drinking his tea.",
+    "reversed": "He says he is fine. The whole house can hear how fine he is."
+   },
+   "career": {
+    "upright": "Stay calm and everybody will think you have a plan. By lunch you will.",
+    "reversed": "Someone up there is in a mood and calling it strategy."
+   },
+   "growth": {
+    "upright": "You can feel it and still not send it. That is power.",
+    "reversed": "You have swallowed so many words you could cough up a letter."
+   }
+  }
+ },
+ {
+  "id": "pentacles-1",
+  "name": "Ace of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "1",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A hand holding one gold coin above a garden gate",
+  "upright": "A solid opportunity, a seed, a practical start",
+  "reversed": "A missed chance, a shaky start, bad planning",
+  "interpretations": {
+   "love": {
+    "upright": "Something real. It shows up on time and it brings a dish.",
+    "reversed": "Looks like gold. Scratch it a little."
+   },
+   "career": {
+    "upright": "A solid chance is coming. It will be wearing ordinary clothes, so pay attention.",
+    "reversed": "Check the details on that one. Then check who typed the details."
+   },
+   "growth": {
+    "upright": "Plant one small thing and stop telling people it is a forest.",
+    "reversed": "You keep buying the notebook. Write in the notebook."
+   }
+  }
+ },
+ {
+  "id": "pentacles-2",
+  "name": "Two of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "2",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A juggler keeping two coins in an endless loop while ships ride the waves",
+  "upright": "Balance, juggling, staying light on your feet",
+  "reversed": "Overload, dropping things, disorganization",
+  "interpretations": {
+   "love": {
+    "upright": "You are fitting love in between two errands. Love can tell.",
+    "reversed": "You are juggling two people and you were never that coordinated."
+   },
+   "career": {
+    "upright": "You can carry both for now. For now, I said.",
+    "reversed": "One of those is going to fall. Choose which, before it chooses."
+   },
+   "growth": {
+    "upright": "Stay loose. The waves are not personal.",
+    "reversed": "You have eleven lists. Where is the list of the lists?"
+   }
+  }
+ },
+ {
+  "id": "pentacles-3",
+  "name": "Three of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "3",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A stonemason at work while two others study the plans",
+  "upright": "Teamwork, craft, good work being noticed",
+  "reversed": "Poor teamwork, corners cut, nobody reading the plan",
+  "interpretations": {
+   "love": {
+    "upright": "Build it together. One of you holds the ladder and does not look at the phone.",
+    "reversed": "You two need a plan, and also to agree that there is a plan."
+   },
+   "career": {
+    "upright": "Your work is being noticed by someone who knows good work.",
+    "reversed": "Three people are on it, so nobody is on it."
+   },
+   "growth": {
+    "upright": "Ask someone better than you to look at it. Breathe while they look.",
+    "reversed": "You skipped a step. You know exactly which step."
+   }
+  }
+ },
+ {
+  "id": "pentacles-4",
+  "name": "Four of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "4",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A figure clutching one coin, with others under the feet and on the crown",
+  "upright": "Holding tight, security, saving",
+  "reversed": "Letting go, loosening up, or spending without looking",
+  "interpretations": {
+   "love": {
+    "upright": "You are holding on so tight he cannot put on his coat.",
+    "reversed": "You are loosening up. I saw you share a dessert."
+   },
+   "career": {
+    "upright": "Being careful is good. Being afraid to buy the good tape is another matter.",
+    "reversed": "You are learning to let others do things wrong in their own way."
+   },
+   "growth": {
+    "upright": "You cannot hold new things with closed hands. It is not even spiritual. It is hands.",
+    "reversed": "Let it go. Not the whole house. Start with the drawer."
+   }
+  }
+ },
+ {
+  "id": "pentacles-5",
+  "name": "Five of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "5",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "Two travelers in the snow passing a lit window",
+  "upright": "Hard times, feeling left out, help nearby",
+  "reversed": "Recovery, the door opening, things easing",
+  "interpretations": {
+   "love": {
+    "upright": "You feel shut out. There is a window with a light in it, and somebody who would open it if you knocked.",
+    "reversed": "The cold part is ending. You can take the scarf off."
+   },
+   "career": {
+    "upright": "It is a lean season, and you do not have to do it alone. Ask.",
+    "reversed": "It is easing. Slowly, but I can hear the pipes thawing."
+   },
+   "growth": {
+    "upright": "Asking for help is a skill. You are rusty, that is all.",
+    "reversed": "You came in from the cold. Now stop apologizing for the snow on your shoes."
+   }
+  }
+ },
+ {
+  "id": "pentacles-6",
+  "name": "Six of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "6",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A merchant with scales giving coins to two people",
+  "upright": "Generosity, giving and receiving, fairness",
+  "reversed": "Strings attached, one-sided giving",
+  "interpretations": {
+   "love": {
+    "upright": "Give and take. Good. Make sure you can tell me what you took.",
+    "reversed": "He gave you a gift and then told eleven people. That is advertising."
+   },
+   "career": {
+    "upright": "Somebody helped you once. Now it is your turn to hold the door.",
+    "reversed": "That favour has a string on it. Follow the string."
+   },
+   "growth": {
+    "upright": "Let people be generous to you without giving them something back by Thursday.",
+    "reversed": "You give so they will stay. Stop and see who stays."
+   }
+  }
+ },
+ {
+  "id": "pentacles-7",
+  "name": "Seven of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "7",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A gardener leaning on a hoe, looking over a vine heavy with coins",
+  "upright": "Patience, checking progress, slow growth",
+  "reversed": "Impatience, effort in the wrong place",
+  "interpretations": {
+   "love": {
+    "upright": "It is growing. Stop pulling it up to look at the roots.",
+    "reversed": "You have been watering that for three years. That is a stick."
+   },
+   "career": {
+    "upright": "Step back and look. It is further along than you think.",
+    "reversed": "You are working hard in somebody else's garden."
+   },
+   "growth": {
+    "upright": "Nothing is wrong. It is just the middle. Middles look like this.",
+    "reversed": "You want the tree by Friday. Trees do not know about Friday."
+   }
+  }
+ },
+ {
+  "id": "pentacles-8",
+  "name": "Eight of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "8",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A craftsman at a bench carving one coin after another",
+  "upright": "Practice, dedication, getting good at something",
+  "reversed": "Boredom, perfectionism, going through the motions",
+  "interpretations": {
+   "love": {
+    "upright": "Love is practice. Same dishes, same person, better jokes.",
+    "reversed": "You are polishing a relationship that needs a conversation."
+   },
+   "career": {
+    "upright": "Keep at it. Nobody sees the practice until they see the result.",
+    "reversed": "You have fixed the same corner forty times. The corner is fine."
+   },
+   "growth": {
+    "upright": "A little every day. It is very dull advice and it has never once been wrong.",
+    "reversed": "You are busy so that you do not have to be good. Sit down and do one properly."
+   }
+  }
+ },
+ {
+  "id": "pentacles-9",
+  "name": "Nine of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "9",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "An elegant woman alone in a vineyard with a falcon on her glove",
+  "upright": "Independence, comfort you earned, enjoying your own company",
+  "reversed": "Relying on others for worth, overwork, showing off",
+  "interpretations": {
+   "love": {
+    "upright": "You are doing very well by yourself. Anybody who joins has to improve the garden.",
+    "reversed": "You have a beautiful life and you are asking a man with no curtains to approve it."
+   },
+   "career": {
+    "upright": "You built that. Walk around in it for an afternoon.",
+    "reversed": "You have the nice things and no time to sit on them."
+   },
+   "growth": {
+    "upright": "Take yourself somewhere nice. Order the thing with the sauce.",
+    "reversed": "Put the price tag down. You were worth it before."
+   }
+  }
+ },
+ {
+  "id": "pentacles-10",
+  "name": "Ten of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "10",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "An old man with his dogs, a family beneath an archway of coins",
+  "upright": "Legacy, family, long-lasting security",
+  "reversed": "Family arguments, short-term thinking",
+  "interpretations": {
+   "love": {
+    "upright": "This one thinks in decades. He has opinions about gutters. Keep him.",
+    "reversed": "His family came with the package. Nobody showed you the package."
+   },
+   "career": {
+    "upright": "Build the thing that will still be standing when you are bored of it.",
+    "reversed": "Somebody is spending the family name and not putting any back."
+   },
+   "growth": {
+    "upright": "Ask the oldest person you know one question today. Then be quiet.",
+    "reversed": "There is an old family argument in this card, and nobody remembers who started it. It was a casserole."
+   }
+  }
+ },
+ {
+  "id": "pentacles-page",
+  "name": "Page of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "Page",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A student holding up a coin as if seeing one for the first time",
+  "upright": "Learning, a practical goal, good news about work",
+  "reversed": "Procrastination, distraction, unfinished study",
+  "interpretations": {
+   "love": {
+    "upright": "Somebody is studying you like an exam. It is sweet. Let them pass.",
+    "reversed": "They keep saying they will plan something. They are researching."
+   },
+   "career": {
+    "upright": "Learn the thing. Take the class. Sit at the front like you mean it.",
+    "reversed": "You opened the course in March. The course misses you."
+   },
+   "growth": {
+    "upright": "Be a student again. It is very good for the skin.",
+    "reversed": "You have nine tabs open about getting started."
+   }
+  }
+ },
+ {
+  "id": "pentacles-knight",
+  "name": "Knight of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "Knight",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A knight on a heavy dark horse standing perfectly still in a ploughed field",
+  "upright": "Reliability, routine, steady work",
+  "reversed": "Stuck in a rut, dull routine, stubbornness",
+  "interpretations": {
+   "love": {
+    "upright": "He is not exciting. He is at the airport when your flight lands. You decide.",
+    "reversed": "You have had the same Tuesday since you met."
+   },
+   "career": {
+    "upright": "Slow horse, straight line. You will finish.",
+    "reversed": "You are very loyal to a system that does not work."
+   },
+   "growth": {
+    "upright": "Do the boring thing again. It is holding up the roof.",
+    "reversed": "Take a different road home. Nobody is asking you to join the circus."
+   }
+  }
+ },
+ {
+  "id": "pentacles-queen",
+  "name": "Queen of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "Queen",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A queen in a garden holding a coin in her lap, a rabbit nearby",
+  "upright": "Practical care, a warm home, good sense",
+  "reversed": "Neglecting yourself, worry, smothering",
+  "interpretations": {
+   "love": {
+    "upright": "The kind of love that puts your coat by the heater. I approve.",
+    "reversed": "You are looking after his life so well, he has not noticed he has one."
+   },
+   "career": {
+    "upright": "You keep that place running. Put it in writing, with your name on it.",
+    "reversed": "You packed everybody's lunch but yours."
+   },
+   "growth": {
+    "upright": "Clean one corner. Cook one thing. Sit down. That is the whole ritual.",
+    "reversed": "The house is perfect and you are in the bathroom eating crackers. Come out."
+   }
+  }
+ },
+ {
+  "id": "pentacles-king",
+  "name": "King of Pentacles",
+  "arcana": "minor",
+  "suit": "Pentacles",
+  "number": "King",
+  "element": "Earth",
+  "domain": "work, home and everyday things",
+  "symbolism": "A king robed in grapevines on a throne carved with bulls",
+  "upright": "Stability, success through steady effort, generosity",
+  "reversed": "Greed, stubbornness, caring only about things",
+  "interpretations": {
+   "love": {
+    "upright": "Dependable, generous, and he owns a good ladder. People overlook the ladder.",
+    "reversed": "He bought you a nice thing so he would not have to say a nice thing."
+   },
+   "career": {
+    "upright": "Think like the owner. Then leave at a reasonable hour, like the owner.",
+    "reversed": "Somebody is counting the spoons while the kitchen is on fire."
+   },
+   "growth": {
+    "upright": "You know how to build. Remember to live in it.",
+    "reversed": "You have enough things. You are running out of places to put your elbows."
+   }
+  }
+ },
+ {
+  "id": "swords-1",
+  "name": "Ace of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "1",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A hand raising a sword through a golden crown",
+  "upright": "Clarity, truth, a new idea",
+  "reversed": "Confusion, harsh words, a bad argument",
+  "interpretations": {
+   "love": {
+    "upright": "Say it plainly. No hints. He has never once caught a hint.",
+    "reversed": "Those words came out sharper than you sharpened them."
+   },
+   "career": {
+    "upright": "A very clear idea is coming. Write it down before somebody talks to you.",
+    "reversed": "The email you are about to send? Put it back."
+   },
+   "growth": {
+    "upright": "The truth is simpler than the story you built around it.",
+    "reversed": "You are arguing with someone in the shower, and you are losing."
+   }
+  }
+ },
+ {
+  "id": "swords-2",
+  "name": "Two of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "2",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A blindfolded woman with two crossed swords, the sea behind her",
+  "upright": "A hard choice, avoidance, a stalemate",
+  "reversed": "The truth revealed, indecision ending",
+  "interpretations": {
+   "love": {
+    "upright": "You know both answers. You are sitting here with a blindfold you tied yourself.",
+    "reversed": "The blindfold is slipping. Good. Look."
+   },
+   "career": {
+    "upright": "Not deciding is also deciding, and it is the worst of the three.",
+    "reversed": "You have the information now. You cannot give it back."
+   },
+   "growth": {
+    "upright": "Take off the blindfold. It does not go with anything.",
+    "reversed": "The thing you did not want to see is smaller than you thought."
+   }
+  }
+ },
+ {
+  "id": "swords-3",
+  "name": "Three of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "3",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A heart pierced by three swords under a grey sky",
+  "upright": "Heartbreak, a painful truth, sorrow",
+  "reversed": "Healing, forgiving, letting the hurt go",
+  "interpretations": {
+   "love": {
+    "upright": "This one hurts. I am not going to make a joke about it. Be kind to yourself this week.",
+    "reversed": "It is healing. It itches, so you know it is healing."
+   },
+   "career": {
+    "upright": "Somebody's words stung. Wait a day, then answer with your chin up.",
+    "reversed": "That criticism has lived in your head for a year, and it has never paid rent."
+   },
+   "growth": {
+    "upright": "Cry if you need to. Then wash your face and text somebody who loves you.",
+    "reversed": "One sword out, two to go. No rushing."
+   }
+  }
+ },
+ {
+  "id": "swords-4",
+  "name": "Four of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "4",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A knight resting in a quiet chapel, his swords put away",
+  "upright": "Rest, recovery, a needed pause",
+  "reversed": "Restlessness, burnout, refusing to stop",
+  "interpretations": {
+   "love": {
+    "upright": "Give it some quiet. Nobody has to fix it tonight.",
+    "reversed": "You two are exhausted and calling it a fight. Go to sleep."
+   },
+   "career": {
+    "upright": "Take the day. The building will still be there. It is made of building.",
+    "reversed": "You are replying to messages in your dreams. I can see you typing."
+   },
+   "growth": {
+    "upright": "Lie down. That is the reading.",
+    "reversed": "You keep saying after this week. Darling, it is always after this week."
+   }
+  }
+ },
+ {
+  "id": "swords-5",
+  "name": "Five of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "5",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A smirking figure gathering swords while two others walk away",
+  "upright": "Winning at too high a price, conflict",
+  "reversed": "Making peace, putting the argument down",
+  "interpretations": {
+   "love": {
+    "upright": "You won the argument. Look around. Who is still in the room?",
+    "reversed": "One of you is about to say sorry. Race them to it."
+   },
+   "career": {
+    "upright": "Let that fool have the last word. He collects them.",
+    "reversed": "The quarrel is old and everybody is bored of it. Put it down."
+   },
+   "growth": {
+    "upright": "Being right is very nice. You cannot eat it.",
+    "reversed": "You do not have to attend every fight with your name on the envelope."
+   }
+  }
+ },
+ {
+  "id": "swords-6",
+  "name": "Six of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "6",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A ferry carrying quiet passengers toward calmer water",
+  "upright": "Moving on, calmer waters ahead",
+  "reversed": "Unfinished business, difficulty leaving",
+  "interpretations": {
+   "love": {
+    "upright": "You are leaving the rough water. It is all right to look back once.",
+    "reversed": "You moved on, but you left your favourite jumper and your dignity. Only one is worth going back for."
+   },
+   "career": {
+    "upright": "A quieter place is ahead. Do not row back for the stapler.",
+    "reversed": "You changed jobs and brought the same boss with you, in your head."
+   },
+   "growth": {
+    "upright": "You do not have to be happy yet. You only have to be in the boat.",
+    "reversed": "You are still carrying something from the other shore. Put it overboard."
+   }
+  }
+ },
+ {
+  "id": "swords-7",
+  "name": "Seven of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "7",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A figure tiptoeing away from a camp with an armful of swords",
+  "upright": "Sneakiness, strategy, something left unsaid",
+  "reversed": "Coming clean, being found out, a conscience",
+  "interpretations": {
+   "love": {
+    "upright": "Somebody is leaving something out. It could be small. It could be you.",
+    "reversed": "A little truth is about to walk in by itself. Offer it a chair."
+   },
+   "career": {
+    "upright": "Keep your good ideas in your own drawer this week.",
+    "reversed": "You got away with it, and it has bothered you ever since. Go and tell them."
+   },
+   "growth": {
+    "upright": "Who are you tiptoeing for? It is your house.",
+    "reversed": "Tell the truth about the small thing. It will let go of your ankle."
+   }
+  }
+ },
+ {
+  "id": "swords-8",
+  "name": "Eight of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "8",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A loosely bound, blindfolded woman among eight swords, with a gap in front of her",
+  "upright": "Feeling trapped, self-imposed limits",
+  "reversed": "Freedom, seeing the way out",
+  "interpretations": {
+   "love": {
+    "upright": "You feel stuck with him. Check the ropes. Who tied that bow?",
+    "reversed": "You have seen the gap. Walk through it. Do not stop to fold the blindfold."
+   },
+   "career": {
+    "upright": "They told you there was no other way. They were standing in front of the door.",
+    "reversed": "You asked one question and the whole cage turned out to be cardboard."
+   },
+   "growth": {
+    "upright": "Half of those rules are yours. Read me the half that are not.",
+    "reversed": "Look at you, with your hands free. What are you going to touch first?"
+   }
+  }
+ },
+ {
+  "id": "swords-9",
+  "name": "Nine of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "9",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A figure sitting up in bed, face in hands, nine swords on the wall",
+  "upright": "Worry, sleepless nights, thoughts growing in the dark",
+  "reversed": "Worry easing, reaching out, morning",
+  "interpretations": {
+   "love": {
+    "upright": "At three in the morning, every text is suspicious. Read it again at breakfast.",
+    "reversed": "You said it out loud and it shrank. They do that."
+   },
+   "career": {
+    "upright": "You are rehearsing a disaster that has not been booked.",
+    "reversed": "The thing you lost sleep over has been postponed. Typical."
+   },
+   "growth": {
+    "upright": "If the nights are heavy, tell somebody in the daytime. A real person, with a kettle.",
+    "reversed": "Morning is coming into this card. I can see it on the floor."
+   }
+  }
+ },
+ {
+  "id": "swords-10",
+  "name": "Ten of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "10",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A fallen cloak pinned by ten swords, dawn breaking over black water",
+  "upright": "Rock bottom, a definite ending, dawn behind it",
+  "reversed": "Getting up again, the worst being past",
+  "interpretations": {
+   "love": {
+    "upright": "Ten. Ten swords. One would have done. It is finished, darling, and look, the sun is coming up.",
+    "reversed": "You got up. I counted ten swords and you still got up."
+   },
+   "career": {
+    "upright": "That project is gone. Stop giving it mouth to mouth.",
+    "reversed": "The worst meeting of the year is behind you. You may exhale."
+   },
+   "growth": {
+    "upright": "This is the dramatic one. Even the card thinks you are overdoing it.",
+    "reversed": "It cannot fall any further, so it might as well climb."
+   }
+  }
+ },
+ {
+  "id": "swords-page",
+  "name": "Page of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "Page",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A young figure with a raised sword, hair blown by the wind, glancing back",
+  "upright": "Curiosity, a sharp mind, news",
+  "reversed": "Gossip, hasty words, all talk",
+  "interpretations": {
+   "love": {
+    "upright": "You have been investigating. I can see eleven tabs and a cousin's wedding album.",
+    "reversed": "Somebody is talking about you, and they have most of it wrong."
+   },
+   "career": {
+    "upright": "Ask the awkward question. Everybody else is sitting on it.",
+    "reversed": "That was a lot of words to say you have not read it."
+   },
+   "growth": {
+    "upright": "Stay curious. Point it at something other than his followers.",
+    "reversed": "Think, and then speak. You have been doing them in the other order."
+   }
+  }
+ },
+ {
+  "id": "swords-knight",
+  "name": "Knight of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "Knight",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A knight charging at full gallop into the wind, sword out",
+  "upright": "Speed, ambition, charging straight in",
+  "reversed": "Recklessness, picking fights, crashing through",
+  "interpretations": {
+   "love": {
+    "upright": "He arrives like a storm and leaves like one. Put away the good glasses.",
+    "reversed": "He wants to argue. He does not mind about what."
+   },
+   "career": {
+    "upright": "Go now, while your nerve is up. Take the helmet.",
+    "reversed": "You have galloped right past the instructions."
+   },
+   "growth": {
+    "upright": "Speed is good. Direction is also a lovely thing to have.",
+    "reversed": "You are very fast at being wrong. Slow down and be wrong less."
+   }
+  }
+ },
+ {
+  "id": "swords-queen",
+  "name": "Queen of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "Queen",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A stern queen raising one hand, her sword perfectly upright",
+  "upright": "Honesty, clear boundaries, sharp wit",
+  "reversed": "Coldness, bitterness, cutting remarks",
+  "interpretations": {
+   "love": {
+    "upright": "Say what you will not put up with, and then do not put up with it. She did. Look at that chair.",
+    "reversed": "You have built such a good wall, nobody can deliver anything."
+   },
+   "career": {
+    "upright": "Be clear, be fair, and stop putting smiley faces on it.",
+    "reversed": "That joke had a knife in it. Everybody noticed the knife."
+   },
+   "growth": {
+    "upright": "You have learned it the hard way. Now use it the easy way.",
+    "reversed": "You are still angry at someone who has not thought of you since the leap year."
+   }
+  }
+ },
+ {
+  "id": "swords-king",
+  "name": "King of Swords",
+  "arcana": "minor",
+  "suit": "Swords",
+  "number": "King",
+  "element": "Air",
+  "domain": "thoughts, words and trouble",
+  "symbolism": "A king facing you squarely with a tilted sword, butterflies on his throne",
+  "upright": "Clear thinking, fairness, good judgment",
+  "reversed": "Coldness, misuse of power, being right at everyone",
+  "interpretations": {
+   "love": {
+    "upright": "He thinks before he speaks. I know. I also thought they were extinct.",
+    "reversed": "He turned your feelings into a debate and gave himself the trophy."
+   },
+   "career": {
+    "upright": "Facts first. Bring the folder. Love the folder.",
+    "reversed": "Somebody is hiding behind the policy. Ask to see the policy."
+   },
+   "growth": {
+    "upright": "Use your head. Your heart has been driving, and it does not have a licence.",
+    "reversed": "You explained your feelings so well that you forgot to have them."
+   }
+  }
+ },
+ {
+  "id": "wands-1",
+  "name": "Ace of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "1",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A hand holding a budding wand over a green valley",
+  "upright": "A spark, inspiration, a bold start",
+  "reversed": "Delay, a false start, low energy",
+  "interpretations": {
+   "love": {
+    "upright": "There is a spark. Stand close enough to get warm and not so close you lose an eyebrow.",
+    "reversed": "That spark was static. It was the carpet."
+   },
+   "career": {
+    "upright": "You have the idea and the energy on the same day. That is rare. Move.",
+    "reversed": "The idea is good. The idea has been good since February."
+   },
+   "growth": {
+    "upright": "Start it badly tonight.",
+    "reversed": "You are waiting to feel ready. Ready is waiting for you to start."
+   }
+  }
+ },
+ {
+  "id": "wands-2",
+  "name": "Two of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "2",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A figure on a rooftop holding a small globe and looking out to sea",
+  "upright": "Planning, choosing a direction, looking outward",
+  "reversed": "Fear of the unknown, playing safe, poor planning",
+  "interpretations": {
+   "love": {
+    "upright": "You are deciding how far you want this to go. Tell the other person there is a map.",
+    "reversed": "You have planned the whole trip and you have not left the porch."
+   },
+   "career": {
+    "upright": "The world is bigger than that car park. Look up.",
+    "reversed": "You are choosing the safe road, and you are bored on it already."
+   },
+   "growth": {
+    "upright": "Think bigger by one size. Not ten. One.",
+    "reversed": "Afraid of the wrong turn, so you are living at the junction."
+   }
+  }
+ },
+ {
+  "id": "wands-3",
+  "name": "Three of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "3",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A figure on a cliff watching ships come in",
+  "upright": "Expansion, waiting for results, looking ahead",
+  "reversed": "Delays, disappointment, a plan too small",
+  "interpretations": {
+   "love": {
+    "upright": "Something is on its way to you by water. Or he lives near a lake. I cannot tell.",
+    "reversed": "You are standing on the dock, and his ship is at somebody else's harbour."
+   },
+   "career": {
+    "upright": "What you sent out is coming back. Be at the dock and look employed.",
+    "reversed": "It is late. Late is not lost. Send a polite message."
+   },
+   "growth": {
+    "upright": "You have done the work. Now you have to do the waiting, which is worse.",
+    "reversed": "You asked the sea for a small favour. Ask for a bigger one."
+   }
+  }
+ },
+ {
+  "id": "wands-4",
+  "name": "Four of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "4",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A garland across four tall wands, two people dancing beneath it",
+  "upright": "Celebration, homecoming, a milestone",
+  "reversed": "Tension at home, a party postponed",
+  "interpretations": {
+   "love": {
+    "upright": "I hear music. Somebody is going to invite you to something. Say yes and bring a dish.",
+    "reversed": "You planned the party and forgot to talk to each other."
+   },
+   "career": {
+    "upright": "Mark the moment. Even a small sandwich can be a ceremony.",
+    "reversed": "You hit the target and they moved the sign."
+   },
+   "growth": {
+    "upright": "You are home, wherever you are standing. Put your bag down.",
+    "reversed": "You do not need a reason to celebrate. It is a Thursday somewhere."
+   }
+  }
+ },
+ {
+  "id": "wands-5",
+  "name": "Five of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "5",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "Five people waving sticks at each other, no one quite landing a blow",
+  "upright": "Squabbles, competition, too many opinions",
+  "reversed": "Avoiding conflict, tension easing",
+  "interpretations": {
+   "love": {
+    "upright": "You are arguing about the dishwasher. It has never been about the dishwasher.",
+    "reversed": "You are avoiding the argument so carefully, it has started following you."
+   },
+   "career": {
+    "upright": "Five people, five sticks, nobody building anything.",
+    "reversed": "It is calming down. Do not be the one who says, and another thing."
+   },
+   "growth": {
+    "upright": "A little friction is how you get polished. And noisy.",
+    "reversed": "You backed out of the fight. Good. That was a fool's fight."
+   }
+  }
+ },
+ {
+  "id": "wands-6",
+  "name": "Six of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "6",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A rider wearing a laurel wreath through a cheering crowd",
+  "upright": "Victory, recognition, being seen",
+  "reversed": "Private success, ego, a fall from favour",
+  "interpretations": {
+   "love": {
+    "upright": "Somebody is proud to be seen with you. Walk slowly. Let them look.",
+    "reversed": "He wants an audience. You wanted a boyfriend."
+   },
+   "career": {
+    "upright": "Applause. Take it. Do not point at everybody else like a game show.",
+    "reversed": "Nobody clapped, and it was still good work."
+   },
+   "growth": {
+    "upright": "You did that. Say it with no but at the end.",
+    "reversed": "You won, and then you read the comments."
+   }
+  }
+ },
+ {
+  "id": "wands-7",
+  "name": "Seven of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "7",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A figure on high ground holding off six wands from below",
+  "upright": "Standing your ground, defending what matters",
+  "reversed": "Giving up, feeling overwhelmed, being defensive",
+  "interpretations": {
+   "love": {
+    "upright": "You do not owe anybody an explanation for who you love. Unless he is wearing sunglasses indoors.",
+    "reversed": "You are defending him to all your friends. Listen to yourself doing it."
+   },
+   "career": {
+    "upright": "Hold your position. You have the hill, and they have an opinion.",
+    "reversed": "You are guarding something nobody wants to take."
+   },
+   "growth": {
+    "upright": "No is a full sentence. It does not need a paragraph and a casserole.",
+    "reversed": "Come down from there. Nobody is attacking. That was the postman."
+   }
+  }
+ },
+ {
+  "id": "wands-8",
+  "name": "Eight of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "8",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "Eight wands flying across a clear blue sky",
+  "upright": "Speed, messages, sudden movement",
+  "reversed": "Delays, crossed wires, rushing",
+  "interpretations": {
+   "love": {
+    "upright": "Messages are flying. Read them properly before you fly one back.",
+    "reversed": "You sent that to the wrong person. Not yet. I am warning you."
+   },
+   "career": {
+    "upright": "Everything moves at once this week. Wear comfortable shoes.",
+    "reversed": "The message got lost. So did the one saying the message got lost."
+   },
+   "growth": {
+    "upright": "Go while it is moving. You can be nervous on the way.",
+    "reversed": "You are in a hurry to get to a place you have not chosen."
+   }
+  }
+ },
+ {
+  "id": "wands-9",
+  "name": "Nine of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "9",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A bandaged figure leaning on one wand before a fence of eight more",
+  "upright": "Resilience, nearly there, one more push",
+  "reversed": "Exhaustion, suspicion, walls up",
+  "interpretations": {
+   "love": {
+    "upright": "You have been hurt before, so you are frisking everybody at the door.",
+    "reversed": "Not everyone is him. Some of them are just wearing his cologne."
+   },
+   "career": {
+    "upright": "One more push. You have come too far to be reasonable now.",
+    "reversed": "You are tired and you are guarding the stapler. Go home."
+   },
+   "growth": {
+    "upright": "You are still standing. Crooked, but standing.",
+    "reversed": "You can put the stick down. The fight was in spring."
+   }
+  }
+ },
+ {
+  "id": "wands-10",
+  "name": "Ten of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "10",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A bent figure carrying ten heavy wands toward a village",
+  "upright": "Burden, too much responsibility, the last mile",
+  "reversed": "Putting the load down, sharing it",
+  "interpretations": {
+   "love": {
+    "upright": "You are carrying this relationship, the shopping, and his mother's opinions.",
+    "reversed": "You put it down. Look how far away he is standing from it."
+   },
+   "career": {
+    "upright": "That is ten people's work, and I count one of you.",
+    "reversed": "Give some of it back. Start with the things that were never yours."
+   },
+   "growth": {
+    "upright": "You can be strong and also ask somebody to get the door.",
+    "reversed": "Set it down, darling. The sky stayed up. Did you see that?"
+   }
+  }
+ },
+ {
+  "id": "wands-page",
+  "name": "Page of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "Page",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A young adventurer studying a tall sprouting wand in the desert",
+  "upright": "Enthusiasm, discovery, exciting news",
+  "reversed": "Hesitation, short-lived excitement, a lack of direction",
+  "interpretations": {
+   "love": {
+    "upright": "Somebody playful is coming. He has a lot of energy and one good pair of trousers.",
+    "reversed": "They were very excited on Monday. Today is Thursday."
+   },
+   "career": {
+    "upright": "Good news with exclamation marks. Try to enjoy it before you plan it.",
+    "reversed": "Nine hobbies in a cupboard. Open the cupboard, one at a time."
+   },
+   "growth": {
+    "upright": "Try it because it is fun. You do not have to sell it.",
+    "reversed": "You are waiting for a sign. This is a wooden stick with a leaf on it. Good enough."
+   }
+  }
+ },
+ {
+  "id": "wands-knight",
+  "name": "Knight of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "Knight",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A knight on a rearing horse in a flame-patterned coat",
+  "upright": "Passion, adventure, going for it",
+  "reversed": "Haste, recklessness, hot and cold",
+  "interpretations": {
+   "love": {
+    "upright": "Exciting! Tremendous! And gone by the weekend. Know what you are ordering.",
+    "reversed": "Hot and cold, hot and cold. That is a faulty tap, darling, and you are not a plumber."
+   },
+   "career": {
+    "upright": "Be bold today. Regret is mostly a list of emails not sent.",
+    "reversed": "You started four fires to feel warm. Put three of them out."
+   },
+   "growth": {
+    "upright": "Go and have the adventure. Tell one person where you are.",
+    "reversed": "You keep leaving before it gets ordinary. Ordinary is where the good part is."
+   }
+  }
+ },
+ {
+  "id": "wands-queen",
+  "name": "Queen of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "Queen",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A queen with a sunflower and a black cat at her feet",
+  "upright": "Confidence, warmth, magnetism",
+  "reversed": "Jealousy, insecurity, demanding attention",
+  "interpretations": {
+   "love": {
+    "upright": "You walked in and the whole room adjusted. Act like you noticed.",
+    "reversed": "You are comparing yourself to somebody who filters her breakfast."
+   },
+   "career": {
+    "upright": "Lead it your way. Yes, with the laugh. Especially with the laugh.",
+    "reversed": "Somebody is threatened by you. It is making them very polite."
+   },
+   "growth": {
+    "upright": "Wear the loud one.",
+    "reversed": "You have made yourself small so someone else could feel tall. Stand up."
+   }
+  }
+ },
+ {
+  "id": "wands-king",
+  "name": "King of Wands",
+  "arcana": "minor",
+  "suit": "Wands",
+  "number": "King",
+  "element": "Fire",
+  "domain": "energy, ambition and adventure",
+  "symbolism": "A king with a blossoming staff, salamanders on his robe",
+  "upright": "Vision, leadership, boldness",
+  "reversed": "Arrogance, impatience, big promises",
+  "interpretations": {
+   "love": {
+    "upright": "He has big plans, and you are in them. Ask to see the plans.",
+    "reversed": "He has a lot of vision for a man who cannot see the laundry."
+   },
+   "career": {
+    "upright": "Point at the horizon and start walking. They will follow, and they will complain, but they will follow.",
+    "reversed": "Big speech, small print, no budget."
+   },
+   "growth": {
+    "upright": "Act like the person you keep describing.",
+    "reversed": "You are giving orders to a room you forgot to thank."
+   }
+  }
+ }
+]

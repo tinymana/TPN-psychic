@@ -1,0 +1,36 @@
+kind: zodiac
+title: All twelve signs
+topic: growth
+cards: wands-7 r, pentacles-king, wands-knight, hierophant, sun, swords-4 r, wands-king, cups-knight, pentacles-queen, cups-10, cups-6, wands-5
+gag: dash, weather
+
+LINDA (grand; act=gesture): It is time for the Zodiac Report. Twelve signs, twelve cards, and eleven of you are going to say, oh my goodness, that is so me.
+* zodiac Aries wands-7
+LINDA (stern): Aries. Seven of Wands, upside down. You are standing on a hill with a big stick, ready to fight, and nobody is coming. Sit down. Have a plum.
+* zodiac Taurus pentacles-king
+LINDA (warm): Taurus. The King of Pentacles. Comfortable, generous, covered in grapes. Nothing is wrong with you this week. I checked behind you as well.
+* zodiac Gemini wands-knight
+LINDA (gossip): Gemini. The Knight of Wands. He has left already. So have you. Come back, darling, you forgot your shoes, and your other opinion.
+* zodiac Cancer hierophant
+LINDA (tender): Cancer. The Hierophant. Somebody older than you said something wise, and you rolled your eyes. Go and ask them to say it again.
+* zodiac Leo sun
+LINDA (dry): Leo. The Sun.
+* beat 1.2
+LINDA (dry; act=judge): Do not say anything. I can feel you being pleased.
+* zodiac Virgo swords-4
+LINDA (stern; act=point): Virgo. Four of Swords, upside down. That means rest, and you have turned it on its head. You have put relax on a list. And you have put it eleventh.
+* zodiac Libra wands-king
+LINDA (warm): Libra. The King of Wands. He makes decisions. I know. I know. Breathe. Start with the sandwich.
+* zodiac Scorpio cups-knight
+LINDA (suspicious): Scorpio. The Knight of Cups. Somebody is coming toward you with a lovely cup and an open heart. Try not to check it for poison. Or check it nicely.
+* zodiac Sagittarius pentacles-queen
+LINDA (plain): Sagittarius. It is your season, and you got the Queen of Pentacles. She wants you to buy a towel. One good towel. You are a grown person. Happy birthday.
+* zodiac Capricorn cups-10
+LINDA (warm): Capricorn. The Ten of Cups. Everybody home, everybody happy, a rainbow over the roof. And you are standing in the middle of it asking who is paying for the rainbow.
+* zodiac Aquarius cups-6
+LINDA (gossip): Aquarius. Six of Cups. Somebody from your childhood is thinking of you. You said you were going to build a submarine. They would like to know how it went.
+* zodiac Pisces wands-5
+LINDA (dry): And Pisces. Five of Wands. Everybody around you is arguing, and you are in the middle of it, crying, because the sticks are beautiful.
+* beat 1
+LINDA (warm): That is your report.
+LINDA (gossip; look=up; act=summon): And I am seeing cars. So many cars. A red line, going on for miles. Somebody tell Dash. He can have that one for free.

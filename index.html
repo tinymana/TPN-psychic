@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deh Card Don’t Lie, with Miss Linda</title><meta name="description" content="A felt psychic, seventy-eight cards and a crystal ball with bad reception. Pull a card, or ask Miss Linda live on The Puppet Network.">
+<meta property="og:title" content="Deh Card Don’t Lie, with Miss Linda"><meta property="og:description" content="Pull a card. She has opinions."><meta property="og:image" content="site/phone.webp"><meta name="theme-color" content="#1c0630"><link rel="icon" href="studio/assets/deck/back.webp"><link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+<a class="skip" href="#pull">Skip to the cards</a>
+<header class="hero"><img class="bg" src="site/hero.webp" alt="Miss Linda, a puppet in a teal head wrap, fans out three tarot cards beside her crystal ball" width="1672" height="941" fetchpriority="high">
+  <div class="words"><h1><img src="studio/assets/logo.webp" alt="Deh Cards Don’t Lie" width="1200" height="787"></h1><p>Tarot, zodiac and strong opinions, live from the mystical parlour of Miss Linda.</p><div class="go"><a class="btn gold" href="#pull">Pull a card</a><a class="btn" href="https://www.youtube.com/@watchtpn/live">Watch her live</a></div></div></header>
+<main>
+  <section id="pull"><h2>What’s on your mind?</h2><p class="lead">Choose one, think about your question, and let her turn it over.</p>
+    <div class="topics" role="group" aria-label="What to ask about"><button data-t="love" aria-pressed="true">Love</button><button data-t="career" aria-pressed="false">Work</button><button data-t="growth" aria-pressed="false">Everything else</button></div>
+    <div class="table"><button id="card" aria-describedby="say"><span class="flip"><img class="back" src="studio/assets/deck/back.webp" alt="" width="600" height="980"><img class="face" alt="" width="600" height="980"></span><span class="sr">Turn over a card</span></button><div id="say" aria-live="polite"><h3>Seventy-eight cards</h3><p>One of them is already looking at you. Tap the deck.</p></div></div></section>
+  <section class="split" id="ask"><img src="site/phone.webp" alt="Miss Linda on her pink rotary telephone" width="1400" height="788" loading="lazy"><div><h2>Ask her on the air</h2><p>While her show is on, type one of these in the <a href="https://www.youtube.com/@watchtpn/live">live chat</a>. She’ll call you up by name, shuffle and tell you the truth.</p>
+    <dl><div><dt>!tarot</dt><dd>and your question</dd></div><div><dt>!ex</dt><dd>before you text them</dd></div><div><dt>!yesno</dt><dd>one card, one answer</dd></div><div><dt>!zodiac Leo</dt><dd>your sign, her notes</dd></div><div><dt>!compatibility Leo Pisces</dt><dd>love or lust</dd></div><div><dt>!crystalball</dt><dd>if it’s working</dd></div></dl>
+    <form id="box" hidden><label>Your first name<input name="name" maxlength="30" autocomplete="off"></label><label>Your question<textarea name="text" maxlength="200" required rows="3"></textarea></label><p class="fine">It may be read out on the show. Leave out last names, numbers and anything private.</p><button class="btn gold">Send it to her table</button><p id="sent" role="status"></p></form></div></section>
+  <section class="split flip-side" id="linda"><img src="site/ball.webp" alt="Miss Linda peers into a glowing crystal ball with a golden telephone inside it" width="900" height="900" loading="lazy"><div><h2>Miss Linda</h2><p>She has been in the same chair since 1997. She reads cards, palms, tea, rooms and the faces of men named Gerald. She has never been wrong. Once, it was Mercury.</p><p>Her crystal ball gets one channel. Her cards are coworkers, and two of them don’t speak. Her former husband, Winston, owes her forty-three dollars, and the spirits would rather not discuss it.</p></div></section>
+  <section id="deck"><h2>The deck</h2><p class="lead">Every card on the show is one of these. Tap one to see what it means.</p><div id="grid"></div></section>
+</main>
+<footer><p>For entertainment purposes only. Miss Linda is a puppet. For anything serious, please talk to somebody you trust or a professional.</p><p><a href="https://www.thepuppet.network">The Puppet Network</a>, a Tiny Mana Studios production.</p></footer>
+<dialog id="look"><button class="x" aria-label="Close">×</button><img alt="" width="600" height="980"><div></div></dialog>
+<script type="module" src="site/site.js"></script>
+</body>
+</html>

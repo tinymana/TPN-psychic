@@ -1,0 +1,21 @@
+{
+  "block_minutes": 30,
+  "buffer_minutes": 30,
+  "writer": "auto",
+  "writer_model": "claude-sonnet-5-5",
+  "checker_model": "claude-haiku-5-5",
+  "daily_usd": 2,
+  "readings_usd": 1,
+  "new_segments_per_day": 20,
+  "rerun_rest_hours": 10,
+  "captions": false,
+  "mode": "auto",
+  "viewers": "auto",
+  "chat_channel": "https://www.youtube.com/@watchtpn",
+  "cooldown_minutes": 20,
+  "queue_limit": 12,
+  "readings_in_a_row": 3,
+  "reversed_chance": 0.3,
+  "tower_for_exes": 0.4,
+  "web_questions": ""
+}

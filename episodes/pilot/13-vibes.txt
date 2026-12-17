@@ -1,0 +1,23 @@
+kind: vibes
+memory: The chair with the clothes on it was declared a witness.
+gag: fees
+
+LINDA (whisper; act=camlean): Everyday things with bad vibes. I do not choose them. I only feel them.
+LINDA (suspicious): The chair in your bedroom. You know the one. It has clothes on it. It has not been a chair since March. That chair has seen everything, and it is keeping notes.
+* beat 1
+LINDA (gossip): An elevator that stops at your floor, and the doors open, and there is nobody there.
+* beat 1.4
+LINDA (whisper): Somebody got in, darling. Say good evening.
+* beat 1
+LINDA (stern): A text message that says, we need to talk. And then nothing for six hours. No. Either talk, or do not knock on the glass.
+* beat .8
+LINDA (offended): Carpet. In a bathroom.
+* beat 1.8
+LINDA (dry; act=shake): I do not need the cards for that.
+LINDA (suspicious; look=up): One moment.
+* beat 1.2
+LINDA (plain; look=up): The spirits want to add one. Go on. Quickly. It is nine dollars a sentence.
+* beat 1.6
+LINDA (dry): They say, a single glove on a fence.
+* beat 1
+LINDA (warm; act=shrug): That is good. I will give them that one for free.

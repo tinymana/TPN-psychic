@@ -1,0 +1,133 @@
+# One card per block. sym: what's on it. mean: the traditional meaning. love, work, grow: how Miss Linda reads it out loud. Upright first, then reversed.
+>fool|The Fool|0
+sym|A traveler at the edge of a cliff, a small bag, a little dog, the morning sun
+mean|New beginnings, trust, a leap taken with a light heart|Carelessness, a leap taken with closed eyes, a start that keeps being put off
+love|Somebody is about to make you feel sixteen again. Enjoy it, but keep your own house key.|You packed for this romance before you were invited.
+work|A fresh start is calling you, and it did not ask for five years of experience.|Do not quit on a Monday because a video told you to. Make the plan first.
+grow|You are allowed to be a beginner. Everybody who is good at something was embarrassing first.|You keep standing at the edge describing the view. Step back or step off, but pick one.
+>magician|The Magician|I
+sym|A raised wand, one hand to the sky and one to the earth, the four suits laid out on a table
+mean|Skill, willpower, having everything you need already|Tricks, wasted talent, somebody who talks better than they do
+love|The charm is real and so is the effort. Watch the hands, though. Always watch the hands.|That smooth talk has been used before. I can see the wear on it.
+work|Every tool you need is already on your table, under the things you are using to avoid it.|Somebody in that office is performing work. Very different from doing it.
+grow|You have the gift. Now the gift would like you to get up before noon.|You know how to do this. You are pretending you don't because then nobody can ask.
+>priestess|The High Priestess|II
+sym|A veiled woman between two pillars, a scroll in her lap, the moon at her feet
+mean|Intuition, secrets, quiet knowledge|Ignored instincts, gossip, a secret that wants out
+love|You already know. You knew before you sat down. You just wanted company while knowing it.|Your stomach has been sending you letters about this person and you have not opened one.
+work|Say less in that meeting. Let them wonder what you know.|Somebody is keeping information to themselves, and it is making the whole place slow.
+grow|Be quiet for ten minutes a day. Your own good sense has been trying to get a word in.|You asked six friends and a card reader. At some point, ask yourself.
+>empress|The Empress|III
+sym|A crowned woman in a garden, ripe wheat, a river, a heart-shaped shield
+mean|Care, abundance, comfort, things growing|Giving too much, neglecting yourself, smothering
+love|This one has warmth in it. Feed it, and let it feed you back.|You are raising a full-grown adult. He has a mother. Send him back to her.
+work|Something you planted is coming up. Water it and stop digging to check.|You look after everybody in that building. Who is looking after you?
+grow|Eat something proper. Open a window. The universe can wait until you have had soup.|You pour for everyone and then wonder why the pot is light.
+>emperor|The Emperor|IV
+sym|A bearded king on a stone throne, ram heads on the arms, bare mountains behind
+mean|Structure, authority, protection, keeping your word|Control, stubbornness, rules for the sake of rules
+love|Steady. This is somebody who reads the lease. Do not be bored by reliable.|If they need to know where you are every hour, that is a warden.
+work|Take charge of it. You have been waiting for permission from people who are also waiting.|Somebody likes the big chair more than the work that comes with it.
+grow|Make the rule and keep the rule. Even a small one. Even the one about the phone in the bed.|You are very strict with yourself about the wrong things.
+>hierophant|The Hierophant|V
+sym|A teacher between two pillars, two crossed keys, two students kneeling
+mean|Tradition, teaching, doing it the proper way|Breaking with custom, advice that no longer fits, questioning the rules
+love|Somebody here wants to do it the old-fashioned way. Meet the family. Wear the good shoes.|You are dating by your auntie's rules, and your auntie has been single since the fax machine.
+work|Find the person who has done this for thirty years and buy them lunch.|We have always done it this way, they said, standing in the puddle.
+grow|There is wisdom in the old ways. There is also dust. Learn which is which.|You may thank the tradition, kiss it on the cheek, and not do it.
+>lovers|The Lovers|VI
+sym|Two figures beneath an angel, a tree of flame, a tree with a snake in it
+mean|Love, a true choice, values that match|A mismatch, a choice avoided, loving the idea of someone
+love|Now that is a card. There is a real connection here, and a real decision attached to it.|You love the person they described on the first date. Have you met the other one?
+work|Choose the work that matches who you are, and not only the one with the nice chairs.|Two bosses, two answers, one of you. Make somebody pick.
+grow|Every yes is a no to something else. So say it like you mean it.|You are trying to keep every door open, and now the house is cold.
+>chariot|The Chariot|VII
+sym|A driver under a starry canopy, two sphinxes pulling different ways
+mean|Determination, victory through focus, moving forward|Losing the reins, rushing, pulling in two directions
+love|Somebody is coming toward you at speed. Make sure they know where they are going.|One of you is driving to the wedding and the other is looking for parking.
+work|Pick one road and go. You will pass people who are still choosing a lane.|You are working very hard in two opposite directions. It looks like standing still.
+grow|Put both hands on the wheel of your own life. And signal.|Slow down. Nobody is chasing you but you.
+>strength|Strength|VIII
+sym|A calm woman with her hands on a lion, an endless loop above her head
+mean|Patience, gentle courage, quiet power|Self-doubt, a short temper, forgetting your own strength
+love|Patience is winning here. You have a lion at home, and somehow it fetches.|You have been calling it keeping the peace. It is only you keeping it.
+work|The loud one is not the strong one. They are about to notice that.|You could do this in your sleep, and you are apologizing while you do it awake.
+grow|You have survived every single one of your worst days. That is a perfect record.|Be as kind to yourself as you are to people who do not return your calls.
+>hermit|The Hermit|IX
+sym|An old man on a mountain with a lantern, a star shining inside it
+mean|Reflection, time alone, inner guidance|Loneliness, hiding, refusing good advice
+love|Take some time for yourself. The right one will not mind waiting, and the wrong one will reveal himself by Tuesday.|That is enough cave. Come outside. Wear something with a button.
+work|Close the door and think. The answer is in the quiet, under the emails.|You are doing it all by yourself and calling it standards. Ask for help.
+grow|Walk without the phone. I know. I felt you flinch.|Being alone is good. Being missing is something else. Call a friend back.
+>wheel|Wheel of Fortune|X
+sym|A great golden wheel, strange creatures riding up and down it
+mean|Change, cycles, luck turning|Bad timing, resisting change, the same lesson again
+love|The wheel is turning. Something that was stuck is about to move. Hold your drink.|Same man, different shirt. You have dated this one before, darling. Look closer.
+work|A change is coming that you did not arrange. Dust off your good shoes.|This is a slow season. Seasons end. That is the whole idea of them.
+grow|What goes around is currently going around. Be good while it passes your house.|If the lesson keeps coming back, it is because you keep signing for the package.
+>justice|Justice|XI
+sym|A robed judge with a sword in one hand and scales in the other
+mean|Fairness, truth, cause and effect|Unfairness, dodging responsibility, a truth delayed
+love|Be honest and expect honesty. If that frightens somebody, you have your answer.|You are keeping score in this relationship. And you are losing at your own game.
+work|Read the thing before you sign the thing. All of it. The small letters are small on purpose.|Somebody took the credit and left you the crumbs. Write it down, with dates.
+grow|The scales are coming level. Make sure you like what is on your side.|You have been the judge, the jury and the defendant. Take the day off.
+>hanged|The Hanged Man|XII
+sym|A man hanging calmly by one foot from a living tree, light around his head
+mean|A pause, a new angle, letting go|Stalling, a sacrifice nobody asked for, being stuck
+love|Wait. I know you hate that word. Look at it upside down and see what falls out of its pockets.|You are waiting for him to change. He is waiting for lunch.
+work|Nothing is moving, and that is useful. See the thing from where you are hanging.|This delay has your fingerprints on it.
+grow|Let go of the rope you are pulling. See how nice your hands feel.|You have been suffering politely and nobody has noticed. Come down from there.
+>death|Death|XIII
+sym|A skeleton in armor on a white horse, the sun rising between two towers
+mean|An ending that makes room, transformation. It isn't about anybody dying|Clinging to what's over, fear of change
+love|Calm down. This card means change. Something is finished, and something better needs the closet space.|It is over. You have been watering a plastic plant.
+work|One chapter is closing. Keep the good pen and leave the rest.|You have outgrown that job and you are walking around in it like tight shoes.
+grow|Put down who you used to be. Say thank you. Do not go back for the coat.|You are holding a funeral for that old life every weekend. Let the poor thing rest.
+>temperance|Temperance|XIV
+sym|An angel pouring water between two cups, one foot on land and one in the stream
+mean|Balance, patience, blending things well|Excess, impatience, one thing taking all the space
+love|A little from you, a little from them, and nobody is pouring alone. Very nice.|One of you is doing the pouring and the other one is the floor.
+work|Slow and even. You will get there, and you will still like people when you arrive.|You have worked through lunch so often your sandwich has filed a complaint.
+grow|Moderation. I am sorry. I was hoping for something more exciting as well.|Too much of something. You know what it is. You smiled when I said it.
+>devil|The Devil|XV
+sym|A horned figure over two people in loose chains they could lift off
+mean|Temptation, habit, a chain you could take off|Breaking free, seeing a bad pattern clearly
+love|The chemistry is tremendous. So is the chemistry in a house fire.|You are getting free of that one. Good. Block the number and the cousin's number.
+work|You are staying for the snacks. Look at the chain. It is not even locked.|You have finally seen what that place was costing you. Keep seeing it.
+grow|That little habit is sitting in your chair, wearing your slippers.|You put it down. I am proud of you. Do not pick it up to check if it is still heavy.
+>tower|The Tower|XVI
+sym|A tall tower struck by lightning, its crown flying off, two people leaping clear
+mean|Sudden change, a truth that knocks things down|A change avoided or delayed, a narrow escape
+love|Oh. Well. Something is coming down, and it was leaning before you got there.|You have seen the cracks. You hung a picture over them.
+work|A surprise is coming to that workplace. Keep your favorite mug at home.|You dodged something. You may never know what. Buy yourself a cake.
+grow|Let it fall. You were only living on one floor of it anyway.|You are holding up a wall that wants to come down. Your arms are tired. Move.
+>star|The Star|XVII
+sym|A woman pouring water under one great star and seven small ones
+mean|Hope, healing, calm after trouble|Lost faith, discouragement, forgetting to look up
+love|After all that, some peace. Somebody is going to be gentle with you. Let them.|Do not give up because of three bad dinners. They were only dinners.
+work|The thing you quietly hope for is not silly. Say it out loud to one person.|You are tired, so everything looks finished. Rest first, then decide.
+grow|You made it through the loud part. Breathe. Look how many of you are still here.|The stars are still up there, darling. It is cloudy, that is all.
+>moon|The Moon|XVIII
+sym|A moon with a sleeping face, a dog and a wolf, a path between two towers
+mean|Dreams, uncertainty, things that look different in the dark|Confusion lifting, a fear shrinking, a truth coming out
+love|You do not have the whole story. Do not write the ending at two in the morning.|The fog is clearing. You will not love everything you see, but at least you will see it.
+work|Something is unclear on purpose. Ask the plain question, and watch who coughs.|You will find out this week what that meeting was really about. Snacks, mostly.
+grow|Not every feeling is a fact. Some of them are just hungry.|That thing you were afraid of was a coat on a chair.
+>sun|The Sun|XIX
+sym|A smiling sun, a child on a white horse, sunflowers over a wall
+mean|Joy, success, warmth, clear days|Joy delayed, pessimism, forgetting to enjoy it
+love|Oh, this is lovely. I am almost annoyed. Enjoy it and do not go looking for the catch.|The sun is out and you are inside reading his old messages.
+work|They are going to see what you can do. Try not to look surprised.|You did well, and then you spent an hour on the one thing that went wrong.
+grow|Good news, and you did not even have to earn it by suffering. Take it.|Happiness called. You let it go to voicemail because you did not know the number.
+>judgement|Judgement|XX
+sym|An angel with a trumpet, people rising with their arms open
+mean|A wake-up call, forgiveness, answering a calling|Harsh self-criticism, ignoring the call
+love|It is time to have the conversation. The real one, with the television off.|You forgave them already. Now do you, and then we can all go home.
+work|You are being called to something. It keeps ringing. Pick up.|You heard the alarm, darling. You have been pressing snooze since spring.
+grow|Look back once, honestly, and then turn around. That is all the looking back you need.|You are still punishing yourself for something nobody else remembers.
+>world|The World|XXI
+sym|A dancer inside a wreath, four creatures watching from the corners
+mean|Completion, wholeness, arriving|Loose ends, a finish line that keeps moving
+love|This is the full circle. You are whole by yourself, and that is exactly why it works.|One conversation is unfinished, and it is sitting between you like a third person.
+work|You finished it. Stand there a moment. Let somebody clap.|It is ninety percent done and you are hiding from the other ten.
+grow|You are exactly where you were trying to get to last year. Look around.|Finish the thing, darling. Any of the things.

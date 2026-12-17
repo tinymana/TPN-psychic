@@ -1,0 +1,32 @@
+kind: exfiles
+title: The man who borrowed forty-three dollars
+memory: She told the whole Winston story: a hat indoors, a lunch that never came, and forty-three dollars.
+gag: winston, interrupt
+
+LINDA (gossip; look=right): It is time to open the Ex Files. Careful. That drawer sticks.
+LINDA (plain): People write to me and they say, Miss Linda, you talk about everybody's ex. What about yours?
+* beat 1.6
+LINDA (dry; act=cross): Fine.
+LINDA (plain): His name is Winston.
+* sfx thunder
+* beat 1.2
+LINDA (offended; look=up): Thank you, Harold. Very dramatic. We all heard it.
+LINDA (gossip; act=lean): I met Winston at a wedding. He was wearing a brown hat. Indoors. At a wedding. And I looked at that hat, and I said to myself, Linda, that is a man with something to hide.
+LINDA (dry): And then he danced.
+* beat 1.2
+LINDA (warm; look=up): Oh, that man could dance.
+* beat 1
+LINDA (stern; act=shake): No. Come back, Linda.
+LINDA (plain): We were married four years. Every week he had a new business. He sold umbrellas, and it stopped raining. He sold ice, and they brought electricity to the hill. He had a boat for one afternoon.
+LINDA (plain; act=gesture): And one morning he stood in the doorway with that hat on, and he said, Linda, lend me forty-three dollars. I will be back by lunch.
+* beat 1.4
+LINDA (suspicious; act=point): Forty-three. You see it? If a man wants money, he says forty. He says fifty. A man who says forty-three has been sitting somewhere with a pencil.
+* beat 1
+LINDA (dry): I made the lunch. It was fish.
+* beat 1.8
+LINDA (tender; look=cards): That was a long fish.
+* beat 1.2
+LINDA (plain; look=up): Every year I ask the spirits where he is. And every year they look at their shoes.
+LINDA (offended; look=up; act=clutch): Yes, I am talking about you. I can feel you fidgeting.
+LINDA (warm; look=cam; act=lean): So when I tell you to ask questions, my darling, I am not calling you a fool. I am calling you from inside the same house.
+LINDA (stern): Ask him what the three is for.

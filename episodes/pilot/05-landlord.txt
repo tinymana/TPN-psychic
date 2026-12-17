@@ -1,0 +1,35 @@
+kind: ball
+title: The ball, for Raymond
+viewer: Raymond from Buffalo | Miss Linda, when will I become rich? | letter
+memory: The crystal ball showed Raymond from Buffalo a beautiful house. It belonged to his landlord.
+gag: ball
+
+LINDA (plain; look=cam): Raymond, from Buffalo. Raymond does not waste time.
+* question
+LINDA (plain; look=cards): Miss Linda, when will I become rich?
+* beat 1.4
+LINDA (dry): Not if. When. I like Raymond.
+LINDA (grand; look=ball): Let me consult the crystal ball.
+* ball on
+* beat 1
+LINDA (whisper; look=ball; act=summon): Hmmmm.
+* beat 2.2
+* ball show money
+LINDA (grand; look=ball): I see money.
+* beat .8
+LINDA (grand; look=ball; act=summon): I see great wealth. It is going from one hand to another hand.
+* ball show house
+LINDA (grand; look=ball): I see a beautiful house. There is a light on in the window, and a man is standing at the door, and he is smiling.
+* beat 1.4
+LINDA (suspicious; look=ball; act=lean): Wait a minute.
+* beat 2
+LINDA (dry; look=cam; act=judge): That is your landlord.
+* beat 1.6
+LINDA (laugh; act=laugh): He is doing very well, Raymond!
+LINDA (warm): No, listen. I cannot tell you about money. Nobody with a lamp on the table can tell you about money. If somebody says they can, hold your wallet and walk backwards.
+LINDA (gossip; look=ball): But the ball does say one more thing.
+* ball show cake
+LINDA (warm; look=ball): Cake. Soon. Very good cake.
+* beat .8
+LINDA (dry): So it is not nothing.
+* ball off

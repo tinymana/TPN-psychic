@@ -1,0 +1,19 @@
+kind: welcome
+gag: winston
+
+* phone ring
+LINDA (dry; look=phone): We are on television. We are on television, and it is ringing.
+* phone pickup
+LINDA (plain): Good evening, Miss Linda's parlour, we are on the air.
+* beat 1.8
+LINDA (suspicious): Who is this?
+* beat 1.8
+LINDA (stern): Breathing is not an answer, darling. I have a cat for that.
+* beat 1.6
+LINDA (gossip; act=judge): Is there a hat? Are you wearing a hat?
+* beat 2
+* phone hangup
+LINDA (dry): They hung up when I said hat.
+* beat 1.4
+LINDA (grand; look=cam; act=gesture): Good evening, my beautiful people! I am Miss Linda. The candles are lit, the cards are awake, and nobody owes me anything that we are going to talk about.
+LINDA (warm; act=lean): Now tell me what is the matter.

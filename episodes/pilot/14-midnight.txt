@@ -1,0 +1,45 @@
+kind: midnight
+title: The Truth Spread
+spread: truth
+topic: growth
+cards: lovers r, wands-10 r, tower
+memory: The Midnight Reading turned up the Tower in the place of what you might be overlooking.
+gag: tower
+
+* sfx thunder
+LINDA (whisper; look=cam; act=camlean): Come closer. Turn down the lamp. This is the Midnight Reading.
+* beat 1.6
+LINDA (whisper; look=cards): Three cards. What you know. What you suspect. And the thing you keep walking around in the dark, with your arms out.
+* shuffle 5
+* deal
+LINDA (whisper; look=cards): What you know.
+* reveal 1
+* beat 1.2
+LINDA (whisper; look=cards; card=1): The Lovers. Upside down.
+LINDA (tender; card=1): You know there is a choice. You have known for a while. You have been calling it timing.
+* beat 1.6
+LINDA (whisper; look=cards): What you suspect.
+* reveal 2
+* beat 1
+LINDA (whisper; look=cards; card=2): The Ten of Wands. Upside down.
+LINDA (tender; card=2): You suspect you could put it down. All of it. And that the sky would stay up without you holding it.
+* beat 1.4
+LINDA (warm; card=2): It would, you know. I have seen it done.
+* beat 1.2
+LINDA (whisper; look=cards): And what you might be overlooking.
+* sfx creak
+* beat 1.6
+* reveal 3
+* beat 2.2
+LINDA (whisper; look=cards; card=3): The Tower.
+* beat 1.6
+LINDA (dry; look=cam; card=3): Nobody even said ex.
+* beat 1.4
+LINDA (tender; card=3; act=lean): Listen to me. This is not a frightening card. It is only an honest one. It says, some of the things you are being so careful with have already changed. You are tiptoeing around a room that is empty.
+* beat 1.4
+LINDA (warm): Put the light on. Look at it. It will be smaller than it was.
+* beat 1.2
+LINDA (whisper): Leave the hall light on tonight. Not for protection.
+* beat 1.2
+LINDA (dry): For the bathroom.
+* clear

@@ -1,0 +1,13 @@
+kind: welcome
+gag: ball, weather
+
+LINDA (whisper; look=cam; act=camlean): Keep your voice down. The crystal ball is asleep.
+* beat 1.4
+LINDA (whisper; look=ball): Look at it. You would think it was nice.
+* beat 1.2
+LINDA (warm): Good evening. I am Miss Linda. I have been in this chair since 1997, and in that time I have been right about four hundred weddings and one fire in a toaster.
+LINDA (gossip): Tonight there is something in the air. I felt it in my knee. My knee said to me, Linda, somebody is going to ask about that man again.
+* beat 1.2
+LINDA (dry; act=judge): So let us get him out of the way early.
+LINDA (plain; look=up): There is also a cold front sitting on my third eye. That is Gus and Sunny, from the weather. I have asked them to move it to Thursday.
+LINDA (warm; act=gesture): Come. Sit. Ask me something.

@@ -1,0 +1,15 @@
+kind: welcome
+gag: coworkers
+
+LINDA (grand; act=gesture): Good evening, good evening. Come in. Wipe your feet. I can see some of you did not wipe your feet.
+* beat 1
+LINDA (warm): I am Miss Linda, and this is my parlour, and everything in it has a feeling about you.
+LINDA (dry; look=deck): The cards are here. Seventy-seven of them.
+* beat 1.8
+LINDA (suspicious; look=cards; act=glance): Somebody is late.
+* beat 1
+LINDA (stern; look=cards): The Knight of Wands. Every night. He says it was the horse.
+* sfx creak
+* beat 1.2
+LINDA (dry; look=left): There he is. Sit down. Do not look at me like that. We have company.
+LINDA (warm; look=cam; act=lean): Now. Who has a question? And I mean a real one. If you already know the answer, you may still ask, but I am going to make a face.

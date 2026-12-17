@@ -1,0 +1,23 @@
+kind: redflags
+title: The flags at the buffet
+gag: grandmother
+
+LINDA (gossip): I went to a wedding on Saturday. I am not going to say whose. I sat by the buffet, and I read the people.
+LINDA (stern; act=point): You can learn everything about a man from a buffet.
+* beat .8
+LINDA (suspicious): This one took the last spring roll, and he looked around first. So he knew.
+* beat 1
+LINDA (offended): This one put back a shrimp.
+* beat 2
+LINDA (dry; act=judge): With his hand.
+* beat 1
+LINDA (gossip): This one was filling a napkin. Not a plate. A napkin. For later. He has a whole other dinner planned, and his wife does not know about it.
+* beat .8
+LINDA (warm): And then there was an old man. He made a plate. He put on the chicken, and he took off the skin. He took the little tomato and moved it to the side. And I thought, what is he doing? He is destroying that plate.
+* beat 1
+LINDA (tender): And he carried it across the room, and he gave it to his wife.
+* beat 1.6
+LINDA (warm; act=clutch): Fifty years. He knows about the tomato.
+* beat 1.2
+LINDA (dry): So. That one is green.
+LINDA (stern): The shrimp man, I have called his grandmother.

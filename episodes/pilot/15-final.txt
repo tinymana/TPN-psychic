@@ -1,0 +1,39 @@
+kind: reading
+title: One more, for Marcus
+viewer: Marcus from Kingston | My mother says I should call my brother. We have not talked in two years. | letter
+spread: special
+topic: love
+cards: cups-10 r, swords-queen, swords-king
+memory: Marcus from Kingston was told to call his brother before the reading was even finished.
+gag: refuse
+
+LINDA (warm; look=cam): I have time for one more. Marcus, from Kingston. Ah! Marcus. How is the weather? Do not answer. I can feel it in my knee.
+* question
+LINDA (plain; look=cards): Marcus says: My mother says I should call my brother. We have not talked in two years.
+* beat 2
+LINDA (tender): Two years.
+LINDA (plain; look=deck): This is a special one. I make up the spread myself. The cards hate it.
+* shuffle 4
+* deal
+LINDA (plain; look=cards): What you are pretending not to see.
+* reveal 1
+LINDA (tender; look=cards; card=1): The Ten of Cups, upside down. That is the family card. Everybody is still there. They are only facing the wrong way.
+LINDA (plain; look=cards): Who to call back.
+* reveal 2
+LINDA (warm; look=cards; card=2): The Queen of Swords.
+* beat 1.2
+LINDA (laugh; card=2; act=laugh): That is your mother! Look at that hand. That is the hand! Everybody knows that hand!
+* beat 1
+LINDA (plain; look=cards): And the last one. What your grandmother would say.
+* beat 2
+LINDA (warm; look=cam; act=cross): No.
+* beat 1.4
+LINDA (warm): I am not going to turn it over.
+LINDA (tender; act=lean): You do not need that one, Marcus. You know what she would say. You can hear her. She is already putting on her shoes.
+* beat 1.6
+LINDA (tender): Two years is a long time, and it is also one telephone call. He may not pick up. Then you leave a message. You say, it is me. You do not have to say the rest.
+* beat 1.4
+LINDA (stern; act=point): Go on. I will wait.
+* beat 2.4
+LINDA (warm): The rest of you can mind your business.
+* clear

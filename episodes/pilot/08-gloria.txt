@@ -1,0 +1,40 @@
+kind: reading
+title: Gloria and the man who is always right
+viewer: Gloria from Chicago | He corrects my stories in front of people. Is this going anywhere? | letter
+spread: triangle
+topic: love
+cards: cups-queen, emperor r, wands-10 r
+memory: Gloria from Chicago has a partner who corrects her stories. She was told to finish one all the way to the end.
+gag: refuse
+
+LINDA (plain; look=cam): Gloria, in Chicago. Come to the table.
+* question
+LINDA (plain; look=cards): Gloria says: He corrects my stories in front of people. Is this going anywhere?
+* beat 2
+LINDA (dry; act=judge): So you say, we went to the lake on Saturday. And he says, it was Sunday.
+* beat 1.4
+LINDA (offended): And who cares, Gloria? Who was waiting on that information?
+LINDA (plain; look=deck): Let me shuffle, before I get upset.
+* shuffle 4.4
+* deal
+LINDA (plain; look=cards): This is you.
+* reveal 1
+LINDA (grand; look=cards; card=1): The Queen of Cups.
+LINDA (warm; card=1; act=tap): She listens. She feels everything in the room, including what is under the sofa. People tell her their troubles at the bus stop. That is you, and it is a gift, and you should charge for it.
+LINDA (plain; look=cards): This is him.
+* reveal 2
+* beat 1.4
+LINDA (dry; look=cards; card=2): The Emperor. Upside down.
+* beat 1
+LINDA (gossip; card=2; act=camlean): I did not say a word. I only turned it over.
+LINDA (stern; card=2): This is a man who needs the chair to be the big chair. And when you are telling a good story, Gloria, for one minute, it is your chair.
+* beat 1.2
+LINDA (warm; look=cam): So he says, it was Sunday.
+LINDA (plain; look=cards): And the two of you, together.
+* reveal 3
+LINDA (plain; look=cards; card=3): Ten of Wands, upside down. Somebody has been carrying ten big sticks up a hill, and this card says, put some of them on the ground.
+LINDA (tender; card=3): I cannot tell you if it is going anywhere. The cards cannot tell you that either. They are made of card.
+LINDA (warm; card=3; act=gesture): But try this. Tell a story tonight. And when he says, it was Sunday, you say, thank you, darling. And then you finish the story. All the way to the end. And you look at his face.
+* beat 1.4
+LINDA (stern): If he is smiling, keep him. If he is checking the calendar, you have your answer, and it will be a Monday.
+* clear

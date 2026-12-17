@@ -1,0 +1,39 @@
+kind: collective
+title: Past, Present and Future
+spread: ppf
+topic: growth
+cards: cups-9, strength, cups-7
+memory: The collective reading was the Nine of Cups, Strength and the Seven of Cups. Everybody was told to pick one wish.
+gag: coworkers
+
+LINDA (warm; look=cam): This first one is for everybody. Yes, you, in the kitchen. You can hear me from there.
+LINDA (plain; look=deck): Three cards. Where you have been. Where you are. Where you are about to go if nobody stops you.
+* shuffle 5
+LINDA (dry; look=cards): They are stiff tonight. The Queen of Swords was up late.
+* deal
+LINDA (plain; look=cards): The past.
+* reveal 1
+* beat .8
+LINDA (grand; look=cards; card=1; act=tap): The Nine of Cups. Look at that. This is the wish card.
+LINDA (warm; card=1): So not long ago, you got something you wanted. It may have been small. It may have been a very good parking space. But you asked, and it came.
+* beat 1
+LINDA (suspicious; act=judge): And did you say thank you? Or did you say, what else is there?
+* beat 1.4
+LINDA (dry): I thought so.
+LINDA (plain; look=cards): The present. Let me see how you are spending it.
+* reveal 2
+LINDA (grand; look=cards; card=2): Strength.
+LINDA (warm; card=2; act=gesture): Now look at her. She has a lion by the face, and she is not even sweating. That is you. You are dealing with something with teeth, and you are doing it politely.
+LINDA (stern; card=2): But listen to me. Patience is holding the lion. It is not letting the lion move in and choose the television.
+* beat 1
+LINDA (plain; look=cards): And the future. Come on. Do not be shy.
+* reveal 3
+* beat 1
+LINDA (suspicious; look=cards; card=3): Seven of Cups.
+LINDA (gossip; card=3; act=tap): Seven cups, all floating in a cloud, and every one of them has a different wonderful thing in it. A castle. A jewel. A snake, for some reason. This is the card of too many ideas.
+LINDA (dry; card=3): This is you at eleven at night, in bed, deciding to open a bakery.
+* beat 1.2
+LINDA (warm; look=cam; act=lean): So here is what I see when I put them in a row. You got a wish. You are stronger than you were. And now you are standing in front of seven new wishes with your mouth open.
+LINDA (stern; act=point): Pick one. Only one. Write it on a piece of paper and put it under the thing you always lose. Then you will find both.
+LINDA (dry; look=cards): That is for everybody. If it did not fit you, it was for the person behind you.
+* clear

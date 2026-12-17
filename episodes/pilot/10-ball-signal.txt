@@ -1,0 +1,37 @@
+kind: ball
+title: The Crystal Ball loses its temper
+memory: The crystal ball picked up a man ordering a pizza and a shipping forecast.
+gag: ball, lenny, technical
+
+LINDA (whisper; look=ball): I am going to try it again. Nobody make a sudden noise.
+* ball on
+* beat 1.4
+LINDA (grand; look=ball; act=summon): Crystal ball. Show me the road ahead for my people.
+* beat 1.6
+* ball show key
+LINDA (grand; look=ball): A key! An old, golden key. Somebody out there is about to open something that has been closed for a very long time.
+* beat 1.4
+LINDA (dry; look=cam): It is the shed.
+* beat 1
+LINDA (plain; look=ball): What else? Come on. I know you have more than a shed.
+* ball static
+LINDA (offended; look=ball): No. No, no. Stay with me.
+* beat 1
+LINDA (suspicious; look=ball; act=lean): There is a man's voice in there.
+* beat 1.8
+LINDA (dry; look=ball): He wants extra olives.
+* beat 1.4
+LINDA (stern): This is a pizza shop. I have paid for the future, and I am getting a pizza shop.
+LINDA (gossip; act=camlean): You know there is an orange gentleman on this network, with foil on his head, who believes this ball picks up the government. He stood right there, and he whispered at it for an hour.
+* beat 1
+LINDA (dry): Lenny. Darling. It does not even pick up Cleveland.
+* ball show hat
+* beat 1.2
+LINDA (suspicious; look=ball): What is that? Is that a hat?
+* beat 1.8
+LINDA (shocked; look=ball): That is a brown hat.
+* ball off
+* beat 1.6
+LINDA (offended): Oh, now you go off. Now you are tired.
+LINDA (stern; look=ball; act=point): I saw it. I saw it, and you saw that I saw it.
+LINDA (dry; look=cam): We will move along.

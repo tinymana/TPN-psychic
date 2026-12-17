@@ -1,0 +1,22 @@
+kind: redflags
+memory: Tonight's spiritual red flags included the one towel and the man called The Falcon.
+gag: clyde
+
+LINDA (stern; act=cross): Spiritual red flags. You saw them. You said, oh look, bunting.
+LINDA (gossip): Number one. He has one towel. One. I do not need to say any more, but I am going to. Where does he think you are going to stand?
+* beat .9
+LINDA (suspicious): Number two. She says, I do not do drama. I could hear the drama before she opened the door. The drama was parking.
+* beat .9
+LINDA (offended): Number three. He has given himself a nickname. He is thirty-eight years old. He sells insurance. The Falcon.
+* beat 1.8
+LINDA (dry; act=judge): I have met falcons. They are on time.
+LINDA (gossip; act=camlean): Number four. They take the telephone into the shower. What is in there? Who is it meeting?
+* beat .9
+LINDA (warm): Number five. When the airplane lands, he claps.
+* beat 1.2
+LINDA (warm; act=nod): No. That one is green. He is happy to be alive, and he is thanking the driver. You keep that man.
+LINDA (gossip; look=right): And I will tell you something else. The Reverend Clyde Clawford, from the other program, sent me a fruit basket this week. And under the fruit, a pamphlet.
+* beat 1
+LINDA (plain): I ate the fruit. And then I used the pamphlet to level the table.
+* beat .8
+LINDA (warm; act=wave): Good evening, Reverend. It is not wobbling any more. God is good.

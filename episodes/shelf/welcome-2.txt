@@ -1,0 +1,14 @@
+kind: welcome
+gag: already, technical
+
+LINDA (warm; look=cam): Ah. You are back. I knew it. I said to the lamp, they will be back, and the lamp said nothing, because it is a lamp.
+* beat 1
+LINDA (grand; act=gesture): I am Miss Linda! Tonight I will look into the past, the present and the future.
+LINDA (dry): The past is the easiest. I will start with that, to warm up.
+* beat 1
+LINDA (grand; look=up; act=summon): I see. I see that some of you had dinner.
+* beat 1.6
+LINDA (suspicious; look=cam; act=lean): One of you had cereal, and you are calling it dinner.
+* beat 1.2
+LINDA (warm; act=nod): Thank you. Thank you. It is a gift.
+LINDA (plain; look=deck): So send me your questions, get a glass of water, and sit up. The cards read better when you are sitting up. It is something to do with the spine.

@@ -1,0 +1,43 @@
+kind: reading
+title: Denise and the ex
+viewer: Denise from Tampa | Miss Linda, will my ex come back? | letter
+spread: ex
+topic: love
+cards: pentacles-10, tower, pentacles-6
+memory: Denise from Tampa asked if her ex would come back. The universe has blocked his number.
+gag: tower, grandmother
+
+LINDA (warm; look=cam): I have a letter from Denise, in Tampa. Good evening, Denise. Nice paper.
+* question
+LINDA (plain; look=cards): Denise says: Miss Linda, will my ex come back?
+* beat 1.4
+LINDA (warm; act=lean): Darling, before I even shuffle these cards, let me ask you something.
+* beat 2.6
+LINDA (suspicious): Why?
+* beat 1.6
+LINDA (plain; look=deck): All right. Let us see what the universe has to say.
+* shuffle 4.6
+* deal
+LINDA (plain; look=cards): First card. Why you want him to.
+* reveal 1
+LINDA (warm; look=cards; card=1): The Ten of Pentacles. A nice house. An archway. A family, and two dogs.
+LINDA (tender; card=1): Denise. You do not miss the man. You miss the Sunday.
+* beat 1.2
+LINDA (dry; card=1; act=tap): And possibly the dogs.
+LINDA (plain; look=cards): Second card. What you would actually get.
+* reveal 2
+* beat 1.8
+LINDA (shocked; look=cards; card=2): Oh.
+* beat 1.8
+LINDA (dry; look=cam; card=2; act=judge): Even the universe has blocked his number.
+* beat 1.2
+LINDA (gossip; card=2): This is the Tower. I did not ask for the Tower. But somebody says the word ex in this room, and that card puts its shoes on.
+LINDA (stern; card=2): You see the two people coming out of the windows? That is you, and that is also you, six months later.
+LINDA (plain; look=cards): And the last card. What to do instead.
+* reveal 3
+LINDA (warm; look=cards; card=3): The Six of Pentacles. Now that is kind.
+LINDA (warm; card=3; act=gesture): This is giving and receiving, and somebody is holding the scales. So this week, let somebody be nice to you. A friend. A sister. Let them pay for the lunch. Do not fight them at the till.
+LINDA (tender): You have been the one with the coins for a long time, Denise. Open the hand.
+* beat 1
+LINDA (stern; act=point): And if your thumb goes near that telephone, I will call your grandmother. I have the number. She picks up on the first ring.
+* clear

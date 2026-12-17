@@ -1,0 +1,32 @@
+kind: welcome
+memory: Miss Linda told the collective the crystal ball is on its last warning.
+gag: technical, winston, ball
+
+LINDA (grand; look=cam; act=gesture): Good evening, my beautiful people. I hope you are ready for the truth, because some of you have been avoiding it all week.
+* beat 1.2
+LINDA (suspicious; look=cam; act=lean): You know who you are. You turned the volume down when I said that.
+LINDA (warm): I am Miss Linda. I have been reading cards for a very long time. I read for my mother. I read for my neighbors. I once read for a man at a bus stop, and he missed the bus, and that was the reading.
+LINDA (plain; look=deck): These are my cards. There are seventy-eight of them. They are very talented, and four of them do not get along.
+LINDA (dry; look=ball): And this is the crystal ball.
+* ball on
+* beat 1.2
+LINDA (warm; look=ball; act=summon): Say good evening to the people.
+* ball static
+LINDA (offended; look=ball): Every night. Every single night.
+* ball off
+LINDA (dry): It is on its last warning. I want everybody at home to be a witness.
+LINDA (plain): Now. If you are new, here is how it works. You ask me something. I shuffle. The cards come up. You do not like it, and you blame me.
+LINDA (stern; act=point): I did not print them.
+LINDA (gossip; act=camlean): And if your picture went fuzzy a moment ago, I knew it would. I felt it at breakfast. I said to my toast, somebody's screen is going to go.
+* phone ring
+* beat .6
+LINDA (plain; look=phone): That is for me.
+* phone pickup
+LINDA (warm): Parlour.
+* beat 1.6
+LINDA (dry): No. He is not here. He has not been here since 1998.
+* beat 1.4
+LINDA (stern): Forty-three dollars. Yes. You tell him I said the whole number.
+* phone hangup
+* beat 1
+LINDA (warm; act=gesture): So! Who is ready?

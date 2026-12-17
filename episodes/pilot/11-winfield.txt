@@ -1,0 +1,44 @@
+kind: reading
+title: The dentist and the boats
+viewer: A dentist in Omaha | I want to quit and paint boats. Am I mad? | letter
+spread: ppf
+topic: career
+cards: swords-6, wands-3, priestess
+memory: A dentist in Omaha wants to quit and paint boats. He drew two cards with boats in them.
+gag: already
+
+LINDA (plain; look=cam): This one is from a dentist in Omaha. He did not sign it. But it smells of mint.
+* question
+LINDA (plain; look=cards): I want to quit and paint boats. Am I mad?
+* beat 1.6
+LINDA (warm): Paint them, or paint pictures of them?
+* beat 1.4
+LINDA (dry): He does not say. Men never say.
+* shuffle 4.2
+* deal
+LINDA (plain; look=cards): The past.
+* reveal 1
+* beat 1.2
+LINDA (shocked; look=cards; card=1): Excuse me.
+* beat 1
+LINDA (laugh; card=1; act=laugh): That is a boat!
+LINDA (gossip; card=1): The Six of Swords. A little family in a boat, going away from the rough water. I shuffled these. You saw me shuffle these.
+LINDA (warm; card=1): So you have been leaving for a while, doctor. In your head. Between the molars.
+LINDA (plain; look=cards): The present.
+* reveal 2
+* beat 1.6
+LINDA (shocked; look=cards; card=2; act=gasp): More boats.
+* beat 1.2
+LINDA (stern; look=cam): Nobody at home can accuse me of anything. My sleeves are very small.
+LINDA (warm; card=2; act=tap): The Three of Wands. A person on a cliff, watching the ships. But look, darling. Look where he is standing. He is still on the land.
+* beat 1
+LINDA (plain; look=cards): And the future.
+* reveal 3
+LINDA (whisper; look=cards; card=3): The High Priestess.
+* beat 1
+LINDA (warm; card=3): She knows something, and she is not going to tell you. She is going to sit there with her scroll until you say it yourself.
+LINDA (tender; look=cam; act=lean): You are not mad. You are tired, and you like blue.
+LINDA (plain; act=gesture): So do not burn down the surgery. Buy one small boat picture's worth of paint. Do it Sunday. And if on Monday you are still thinking about it with somebody's jaw in your hands, go and talk to a person who understands money and have a real plan.
+* beat 1
+LINDA (dry): And finish the jaw first.
+* clear

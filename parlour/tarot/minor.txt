@@ -1,0 +1,337 @@
+# Cups: feelings, love, family. Pentacles: work, home, the everyday. Swords: thoughts, words, trouble. Wands: energy, ambition, adventure.
+>cups-1|Ace of Cups|1|cups
+sym|A cup overflowing into a still pool, a dove above it
+mean|New love, an open heart, feelings beginning|Feelings held back, an empty cup, love turned away
+love|A new feeling is arriving. It did not call first. Let it in anyway.|Your heart has the lights off and is pretending nobody is home.
+work|You could love this work. Imagine. People do it.|You have nothing left to pour out there. Go home and fill up.
+grow|Say the soft thing. It will not kill you. I checked.|You are keeping it all in a very small cup with a lid on it.
+>cups-2|Two of Cups|2|cups
+sym|Two people raising their cups to one another
+mean|Partnership, attraction, meeting as equals|Imbalance, a quarrel, a break in the bond
+love|Two people, two cups, nobody holding both. That is how it is supposed to look.|You two are having two different relationships in the same kitchen.
+work|A good partner is coming. The kind who answers messages.|That partnership has one partner in it.
+grow|Let somebody meet you halfway. You do not get extra points for walking the whole road.|Make up with yourself first. You two have not been speaking.
+>cups-3|Three of Cups|3|cups
+sym|Three friends dancing with their cups held high
+mean|Friendship, celebration, good company|Gossip, overdoing it, a friend left out
+love|Your friends know something about this one. Ask them. Then actually listen.|Three is a lovely number for friends. Count the people in this romance for me.
+work|Celebrate the small win. With cake. I am very serious about the cake.|Less gossip by the kettle. One of them is repeating it.
+grow|Call your people. The funny one first.|You have been to the party. The party has been to you. Drink some water.
+>cups-4|Four of Cups|4|cups
+sym|A bored man under a tree, ignoring a cup held out to him
+mean|Boredom, missing what's offered, turning inward|Waking up, noticing a chance, saying yes again
+love|Somebody is being nice to you right now, and you are looking over their shoulder.|You are finally looking up. Good. They have been waving for a month.
+work|An offer is sitting right there. You are sulking in front of it.|You are ready to care again. Start before you talk yourself out of it.
+grow|You are not tired. You are bored, and it is wearing tired's clothes.|Welcome back. We kept your seat.
+>cups-5|Five of Cups|5|cups
+sym|A cloaked figure staring at three spilled cups, two still standing behind
+mean|Regret, loss, looking only at what spilled|Acceptance, moving on, turning around
+love|Three cups fell down. Turn around, darling. Two are still standing.|You cried, you washed your face, and you got up. I see you.
+work|It did not work. All right. What is still on the table?|You have stopped telling that story about the old job. Everybody is grateful.
+grow|You are allowed to be sad about it. You are not allowed to move in.|You have turned around. Now walk.
+>cups-6|Six of Cups|6|cups
+sym|A child handing over a cup full of flowers in an old courtyard
+mean|Memories, kindness, the past returning|Stuck in the past, rose-tinted glasses
+love|Somebody from before is thinking about before. That is all it is, until they say so.|You miss who you were then. That is a different thing from missing him.
+work|An old contact will be useful. Be nice. You owe them a phone call.|It was not better back then. You were just younger and nobody had email.
+grow|Do something you loved when you were nine. Nobody has to know.|Memory is a lovely place to visit. Check out is at eleven.
+>cups-7|Seven of Cups|7|cups
+sym|Seven cups in a cloud, each holding a different dream
+mean|Choices, daydreams, wishful thinking|Clarity, choosing one thing, a fantasy popping
+love|You have seven options, and four of them are imaginary.|You have stopped dreaming about what he could be. Look at what he is. He is late.
+work|So many ideas. Pick one and be boring about it for a month.|You have made up your mind. Do not ask anyone else. They will only open it again.
+grow|A wish is a start. Then it needs shoes.|The fog has gone and there is only one cup. It was always that one.
+>cups-8|Eight of Cups|8|cups
+sym|A figure walking away from eight stacked cups beneath a watching moon
+mean|Walking away, looking for something deeper|Afraid to leave, drifting, going back again
+love|You can love it and still leave it. Take the good blanket.|You have left three times. Your coat does not believe you any more.
+work|It is fine there. Fine is not what you asked for, is it?|You have one foot out of the door, and the door is getting tired.
+grow|Walk toward the quiet thing you want. Nobody has to clap.|You know the way out. You keep stopping to water the plants.
+>cups-9|Nine of Cups|9|cups
+sym|A contented figure with folded arms before nine shining cups
+mean|A wish granted, contentment, comfort|Smugness, wanting more, a wish that didn't fit
+love|A wish is in this card. Be careful how you word it. The universe is very literal.|You got what you asked for. Next time, ask for somebody who calls.
+work|You have earned that satisfied look. Wear it for a day or two.|You have enough. You are looking in the neighbour's window.
+grow|This is the wish card. Whatever you were thinking just then, I saw it.|Count what you have. Out loud. It takes longer than you think.
+>cups-10|Ten of Cups|10|cups
+sym|A family beneath a rainbow of ten cups
+mean|Harmony, home, lasting happiness|Family friction, a picture-perfect front
+love|Home. That is what this card says. Whatever home looks like for you.|It is beautiful in the photographs. How is it in the car?
+work|Go home on time. Somebody there likes you better than they do.|You have brought that job home, and it is sitting at the table, chewing.
+grow|Your people are your people. Even that one.|Every family has a thing nobody mentions. Somebody is about to mention it.
+>cups-page|Page of Cups|Page|cups
+sym|A young dreamer surprised by a fish popping out of a cup
+mean|A sweet message, imagination, a tender surprise|Moodiness, silliness at the wrong time, a blocked dream
+love|A sweet message is on its way. It may contain a little drawing of a fish.|That is a very sensitive person with a very short attention span.
+work|The odd idea is the good one. Yes, that one, with the fish.|Somebody is taking a small comment very personally. Check the mirror first.
+grow|Let yourself be surprised. You have been organizing it out of your life.|You stopped making things. Start again, badly.
+>cups-knight|Knight of Cups|Knight|cups
+sym|A knight on a slow white horse, holding a cup out like an invitation
+mean|Romance, charm, an offer from the heart|Empty promises, moodiness, charm without follow-through
+love|Here comes somebody with flowers. Ask where he is parked and whose flowers they are.|He writes beautiful messages and does not own a calendar.
+work|An invitation is coming. Dress for it in your mind today.|That was a lovely speech. Was there a date in it? A number? Anything?
+grow|Follow the feeling, but let your good sense hold the map.|You are in love with beginnings. Try a middle.
+>cups-queen|Queen of Cups|Queen|cups
+sym|A queen by the sea gazing into an ornate closed cup
+mean|Compassion, deep feeling, good listening|Overwhelm, taking on everyone's feelings
+love|You love deeply and you listen well. Do not waste that on somebody who says k.|You are feeling his feelings for him. Give them back.
+work|You can read a room. Trust the reading.|You are the office's therapist, darling, and they are not paying the rate.
+grow|Be soft. It takes more nerve than the other thing.|You took on everybody's weather. No wonder you are raining.
+>cups-king|King of Cups|King|cups
+sym|A calm king on a throne that floats on a rough sea
+mean|Emotional balance, calm, kind leadership|Bottled-up feelings, coldness, sulking
+love|Someone steady. The sea is jumping about, and this one is drinking his tea.|He says he is fine. The whole house can hear how fine he is.
+work|Stay calm and everybody will think you have a plan. By lunch you will.|Someone up there is in a mood and calling it strategy.
+grow|You can feel it and still not send it. That is power.|You have swallowed so many words you could cough up a letter.
+>pentacles-1|Ace of Pentacles|1|pentacles
+sym|A hand holding one gold coin above a garden gate
+mean|A solid opportunity, a seed, a practical start|A missed chance, a shaky start, bad planning
+love|Something real. It shows up on time and it brings a dish.|Looks like gold. Scratch it a little.
+work|A solid chance is coming. It will be wearing ordinary clothes, so pay attention.|Check the details on that one. Then check who typed the details.
+grow|Plant one small thing and stop telling people it is a forest.|You keep buying the notebook. Write in the notebook.
+>pentacles-2|Two of Pentacles|2|pentacles
+sym|A juggler keeping two coins in an endless loop while ships ride the waves
+mean|Balance, juggling, staying light on your feet|Overload, dropping things, disorganization
+love|You are fitting love in between two errands. Love can tell.|You are juggling two people and you were never that coordinated.
+work|You can carry both for now. For now, I said.|One of those is going to fall. Choose which, before it chooses.
+grow|Stay loose. The waves are not personal.|You have eleven lists. Where is the list of the lists?
+>pentacles-3|Three of Pentacles|3|pentacles
+sym|A stonemason at work while two others study the plans
+mean|Teamwork, craft, good work being noticed|Poor teamwork, corners cut, nobody reading the plan
+love|Build it together. One of you holds the ladder and does not look at the phone.|You two need a plan, and also to agree that there is a plan.
+work|Your work is being noticed by someone who knows good work.|Three people are on it, so nobody is on it.
+grow|Ask someone better than you to look at it. Breathe while they look.|You skipped a step. You know exactly which step.
+>pentacles-4|Four of Pentacles|4|pentacles
+sym|A figure clutching one coin, with others under the feet and on the crown
+mean|Holding tight, security, saving|Letting go, loosening up, or spending without looking
+love|You are holding on so tight he cannot put on his coat.|You are loosening up. I saw you share a dessert.
+work|Being careful is good. Being afraid to buy the good tape is another matter.|You are learning to let others do things wrong in their own way.
+grow|You cannot hold new things with closed hands. It is not even spiritual. It is hands.|Let it go. Not the whole house. Start with the drawer.
+>pentacles-5|Five of Pentacles|5|pentacles
+sym|Two travelers in the snow passing a lit window
+mean|Hard times, feeling left out, help nearby|Recovery, the door opening, things easing
+love|You feel shut out. There is a window with a light in it, and somebody who would open it if you knocked.|The cold part is ending. You can take the scarf off.
+work|It is a lean season, and you do not have to do it alone. Ask.|It is easing. Slowly, but I can hear the pipes thawing.
+grow|Asking for help is a skill. You are rusty, that is all.|You came in from the cold. Now stop apologizing for the snow on your shoes.
+>pentacles-6|Six of Pentacles|6|pentacles
+sym|A merchant with scales giving coins to two people
+mean|Generosity, giving and receiving, fairness|Strings attached, one-sided giving
+love|Give and take. Good. Make sure you can tell me what you took.|He gave you a gift and then told eleven people. That is advertising.
+work|Somebody helped you once. Now it is your turn to hold the door.|That favour has a string on it. Follow the string.
+grow|Let people be generous to you without giving them something back by Thursday.|You give so they will stay. Stop and see who stays.
+>pentacles-7|Seven of Pentacles|7|pentacles
+sym|A gardener leaning on a hoe, looking over a vine heavy with coins
+mean|Patience, checking progress, slow growth|Impatience, effort in the wrong place
+love|It is growing. Stop pulling it up to look at the roots.|You have been watering that for three years. That is a stick.
+work|Step back and look. It is further along than you think.|You are working hard in somebody else's garden.
+grow|Nothing is wrong. It is just the middle. Middles look like this.|You want the tree by Friday. Trees do not know about Friday.
+>pentacles-8|Eight of Pentacles|8|pentacles
+sym|A craftsman at a bench carving one coin after another
+mean|Practice, dedication, getting good at something|Boredom, perfectionism, going through the motions
+love|Love is practice. Same dishes, same person, better jokes.|You are polishing a relationship that needs a conversation.
+work|Keep at it. Nobody sees the practice until they see the result.|You have fixed the same corner forty times. The corner is fine.
+grow|A little every day. It is very dull advice and it has never once been wrong.|You are busy so that you do not have to be good. Sit down and do one properly.
+>pentacles-9|Nine of Pentacles|9|pentacles
+sym|An elegant woman alone in a vineyard with a falcon on her glove
+mean|Independence, comfort you earned, enjoying your own company|Relying on others for worth, overwork, showing off
+love|You are doing very well by yourself. Anybody who joins has to improve the garden.|You have a beautiful life and you are asking a man with no curtains to approve it.
+work|You built that. Walk around in it for an afternoon.|You have the nice things and no time to sit on them.
+grow|Take yourself somewhere nice. Order the thing with the sauce.|Put the price tag down. You were worth it before.
+>pentacles-10|Ten of Pentacles|10|pentacles
+sym|An old man with his dogs, a family beneath an archway of coins
+mean|Legacy, family, long-lasting security|Family arguments, short-term thinking
+love|This one thinks in decades. He has opinions about gutters. Keep him.|His family came with the package. Nobody showed you the package.
+work|Build the thing that will still be standing when you are bored of it.|Somebody is spending the family name and not putting any back.
+grow|Ask the oldest person you know one question today. Then be quiet.|There is an old family argument in this card, and nobody remembers who started it. It was a casserole.
+>pentacles-page|Page of Pentacles|Page|pentacles
+sym|A student holding up a coin as if seeing one for the first time
+mean|Learning, a practical goal, good news about work|Procrastination, distraction, unfinished study
+love|Somebody is studying you like an exam. It is sweet. Let them pass.|They keep saying they will plan something. They are researching.
+work|Learn the thing. Take the class. Sit at the front like you mean it.|You opened the course in March. The course misses you.
+grow|Be a student again. It is very good for the skin.|You have nine tabs open about getting started.
+>pentacles-knight|Knight of Pentacles|Knight|pentacles
+sym|A knight on a heavy dark horse standing perfectly still in a ploughed field
+mean|Reliability, routine, steady work|Stuck in a rut, dull routine, stubbornness
+love|He is not exciting. He is at the airport when your flight lands. You decide.|You have had the same Tuesday since you met.
+work|Slow horse, straight line. You will finish.|You are very loyal to a system that does not work.
+grow|Do the boring thing again. It is holding up the roof.|Take a different road home. Nobody is asking you to join the circus.
+>pentacles-queen|Queen of Pentacles|Queen|pentacles
+sym|A queen in a garden holding a coin in her lap, a rabbit nearby
+mean|Practical care, a warm home, good sense|Neglecting yourself, worry, smothering
+love|The kind of love that puts your coat by the heater. I approve.|You are looking after his life so well, he has not noticed he has one.
+work|You keep that place running. Put it in writing, with your name on it.|You packed everybody's lunch but yours.
+grow|Clean one corner. Cook one thing. Sit down. That is the whole ritual.|The house is perfect and you are in the bathroom eating crackers. Come out.
+>pentacles-king|King of Pentacles|King|pentacles
+sym|A king robed in grapevines on a throne carved with bulls
+mean|Stability, success through steady effort, generosity|Greed, stubbornness, caring only about things
+love|Dependable, generous, and he owns a good ladder. People overlook the ladder.|He bought you a nice thing so he would not have to say a nice thing.
+work|Think like the owner. Then leave at a reasonable hour, like the owner.|Somebody is counting the spoons while the kitchen is on fire.
+grow|You know how to build. Remember to live in it.|You have enough things. You are running out of places to put your elbows.
+>swords-1|Ace of Swords|1|swords
+sym|A hand raising a sword through a golden crown
+mean|Clarity, truth, a new idea|Confusion, harsh words, a bad argument
+love|Say it plainly. No hints. He has never once caught a hint.|Those words came out sharper than you sharpened them.
+work|A very clear idea is coming. Write it down before somebody talks to you.|The email you are about to send? Put it back.
+grow|The truth is simpler than the story you built around it.|You are arguing with someone in the shower, and you are losing.
+>swords-2|Two of Swords|2|swords
+sym|A blindfolded woman with two crossed swords, the sea behind her
+mean|A hard choice, avoidance, a stalemate|The truth revealed, indecision ending
+love|You know both answers. You are sitting here with a blindfold you tied yourself.|The blindfold is slipping. Good. Look.
+work|Not deciding is also deciding, and it is the worst of the three.|You have the information now. You cannot give it back.
+grow|Take off the blindfold. It does not go with anything.|The thing you did not want to see is smaller than you thought.
+>swords-3|Three of Swords|3|swords
+sym|A heart pierced by three swords under a grey sky
+mean|Heartbreak, a painful truth, sorrow|Healing, forgiving, letting the hurt go
+love|This one hurts. I am not going to make a joke about it. Be kind to yourself this week.|It is healing. It itches, so you know it is healing.
+work|Somebody's words stung. Wait a day, then answer with your chin up.|That criticism has lived in your head for a year, and it has never paid rent.
+grow|Cry if you need to. Then wash your face and text somebody who loves you.|One sword out, two to go. No rushing.
+>swords-4|Four of Swords|4|swords
+sym|A knight resting in a quiet chapel, his swords put away
+mean|Rest, recovery, a needed pause|Restlessness, burnout, refusing to stop
+love|Give it some quiet. Nobody has to fix it tonight.|You two are exhausted and calling it a fight. Go to sleep.
+work|Take the day. The building will still be there. It is made of building.|You are replying to messages in your dreams. I can see you typing.
+grow|Lie down. That is the reading.|You keep saying after this week. Darling, it is always after this week.
+>swords-5|Five of Swords|5|swords
+sym|A smirking figure gathering swords while two others walk away
+mean|Winning at too high a price, conflict|Making peace, putting the argument down
+love|You won the argument. Look around. Who is still in the room?|One of you is about to say sorry. Race them to it.
+work|Let that fool have the last word. He collects them.|The quarrel is old and everybody is bored of it. Put it down.
+grow|Being right is very nice. You cannot eat it.|You do not have to attend every fight with your name on the envelope.
+>swords-6|Six of Swords|6|swords
+sym|A ferry carrying quiet passengers toward calmer water
+mean|Moving on, calmer waters ahead|Unfinished business, difficulty leaving
+love|You are leaving the rough water. It is all right to look back once.|You moved on, but you left your favourite jumper and your dignity. Only one is worth going back for.
+work|A quieter place is ahead. Do not row back for the stapler.|You changed jobs and brought the same boss with you, in your head.
+grow|You do not have to be happy yet. You only have to be in the boat.|You are still carrying something from the other shore. Put it overboard.
+>swords-7|Seven of Swords|7|swords
+sym|A figure tiptoeing away from a camp with an armful of swords
+mean|Sneakiness, strategy, something left unsaid|Coming clean, being found out, a conscience
+love|Somebody is leaving something out. It could be small. It could be you.|A little truth is about to walk in by itself. Offer it a chair.
+work|Keep your good ideas in your own drawer this week.|You got away with it, and it has bothered you ever since. Go and tell them.
+grow|Who are you tiptoeing for? It is your house.|Tell the truth about the small thing. It will let go of your ankle.
+>swords-8|Eight of Swords|8|swords
+sym|A loosely bound, blindfolded woman among eight swords, with a gap in front of her
+mean|Feeling trapped, self-imposed limits|Freedom, seeing the way out
+love|You feel stuck with him. Check the ropes. Who tied that bow?|You have seen the gap. Walk through it. Do not stop to fold the blindfold.
+work|They told you there was no other way. They were standing in front of the door.|You asked one question and the whole cage turned out to be cardboard.
+grow|Half of those rules are yours. Read me the half that are not.|Look at you, with your hands free. What are you going to touch first?
+>swords-9|Nine of Swords|9|swords
+sym|A figure sitting up in bed, face in hands, nine swords on the wall
+mean|Worry, sleepless nights, thoughts growing in the dark|Worry easing, reaching out, morning
+love|At three in the morning, every text is suspicious. Read it again at breakfast.|You said it out loud and it shrank. They do that.
+work|You are rehearsing a disaster that has not been booked.|The thing you lost sleep over has been postponed. Typical.
+grow|If the nights are heavy, tell somebody in the daytime. A real person, with a kettle.|Morning is coming into this card. I can see it on the floor.
+>swords-10|Ten of Swords|10|swords
+sym|A fallen cloak pinned by ten swords, dawn breaking over black water
+mean|Rock bottom, a definite ending, dawn behind it|Getting up again, the worst being past
+love|Ten. Ten swords. One would have done. It is finished, darling, and look, the sun is coming up.|You got up. I counted ten swords and you still got up.
+work|That project is gone. Stop giving it mouth to mouth.|The worst meeting of the year is behind you. You may exhale.
+grow|This is the dramatic one. Even the card thinks you are overdoing it.|It cannot fall any further, so it might as well climb.
+>swords-page|Page of Swords|Page|swords
+sym|A young figure with a raised sword, hair blown by the wind, glancing back
+mean|Curiosity, a sharp mind, news|Gossip, hasty words, all talk
+love|You have been investigating. I can see eleven tabs and a cousin's wedding album.|Somebody is talking about you, and they have most of it wrong.
+work|Ask the awkward question. Everybody else is sitting on it.|That was a lot of words to say you have not read it.
+grow|Stay curious. Point it at something other than his followers.|Think, and then speak. You have been doing them in the other order.
+>swords-knight|Knight of Swords|Knight|swords
+sym|A knight charging at full gallop into the wind, sword out
+mean|Speed, ambition, charging straight in|Recklessness, picking fights, crashing through
+love|He arrives like a storm and leaves like one. Put away the good glasses.|He wants to argue. He does not mind about what.
+work|Go now, while your nerve is up. Take the helmet.|You have galloped right past the instructions.
+grow|Speed is good. Direction is also a lovely thing to have.|You are very fast at being wrong. Slow down and be wrong less.
+>swords-queen|Queen of Swords|Queen|swords
+sym|A stern queen raising one hand, her sword perfectly upright
+mean|Honesty, clear boundaries, sharp wit|Coldness, bitterness, cutting remarks
+love|Say what you will not put up with, and then do not put up with it. She did. Look at that chair.|You have built such a good wall, nobody can deliver anything.
+work|Be clear, be fair, and stop putting smiley faces on it.|That joke had a knife in it. Everybody noticed the knife.
+grow|You have learned it the hard way. Now use it the easy way.|You are still angry at someone who has not thought of you since the leap year.
+>swords-king|King of Swords|King|swords
+sym|A king facing you squarely with a tilted sword, butterflies on his throne
+mean|Clear thinking, fairness, good judgment|Coldness, misuse of power, being right at everyone
+love|He thinks before he speaks. I know. I also thought they were extinct.|He turned your feelings into a debate and gave himself the trophy.
+work|Facts first. Bring the folder. Love the folder.|Somebody is hiding behind the policy. Ask to see the policy.
+grow|Use your head. Your heart has been driving, and it does not have a licence.|You explained your feelings so well that you forgot to have them.
+>wands-1|Ace of Wands|1|wands
+sym|A hand holding a budding wand over a green valley
+mean|A spark, inspiration, a bold start|Delay, a false start, low energy
+love|There is a spark. Stand close enough to get warm and not so close you lose an eyebrow.|That spark was static. It was the carpet.
+work|You have the idea and the energy on the same day. That is rare. Move.|The idea is good. The idea has been good since February.
+grow|Start it badly tonight.|You are waiting to feel ready. Ready is waiting for you to start.
+>wands-2|Two of Wands|2|wands
+sym|A figure on a rooftop holding a small globe and looking out to sea
+mean|Planning, choosing a direction, looking outward|Fear of the unknown, playing safe, poor planning
+love|You are deciding how far you want this to go. Tell the other person there is a map.|You have planned the whole trip and you have not left the porch.
+work|The world is bigger than that car park. Look up.|You are choosing the safe road, and you are bored on it already.
+grow|Think bigger by one size. Not ten. One.|Afraid of the wrong turn, so you are living at the junction.
+>wands-3|Three of Wands|3|wands
+sym|A figure on a cliff watching ships come in
+mean|Expansion, waiting for results, looking ahead|Delays, disappointment, a plan too small
+love|Something is on its way to you by water. Or he lives near a lake. I cannot tell.|You are standing on the dock, and his ship is at somebody else's harbour.
+work|What you sent out is coming back. Be at the dock and look employed.|It is late. Late is not lost. Send a polite message.
+grow|You have done the work. Now you have to do the waiting, which is worse.|You asked the sea for a small favour. Ask for a bigger one.
+>wands-4|Four of Wands|4|wands
+sym|A garland across four tall wands, two people dancing beneath it
+mean|Celebration, homecoming, a milestone|Tension at home, a party postponed
+love|I hear music. Somebody is going to invite you to something. Say yes and bring a dish.|You planned the party and forgot to talk to each other.
+work|Mark the moment. Even a small sandwich can be a ceremony.|You hit the target and they moved the sign.
+grow|You are home, wherever you are standing. Put your bag down.|You do not need a reason to celebrate. It is a Thursday somewhere.
+>wands-5|Five of Wands|5|wands
+sym|Five people waving sticks at each other, no one quite landing a blow
+mean|Squabbles, competition, too many opinions|Avoiding conflict, tension easing
+love|You are arguing about the dishwasher. It has never been about the dishwasher.|You are avoiding the argument so carefully, it has started following you.
+work|Five people, five sticks, nobody building anything.|It is calming down. Do not be the one who says, and another thing.
+grow|A little friction is how you get polished. And noisy.|You backed out of the fight. Good. That was a fool's fight.
+>wands-6|Six of Wands|6|wands
+sym|A rider wearing a laurel wreath through a cheering crowd
+mean|Victory, recognition, being seen|Private success, ego, a fall from favour
+love|Somebody is proud to be seen with you. Walk slowly. Let them look.|He wants an audience. You wanted a boyfriend.
+work|Applause. Take it. Do not point at everybody else like a game show.|Nobody clapped, and it was still good work.
+grow|You did that. Say it with no but at the end.|You won, and then you read the comments.
+>wands-7|Seven of Wands|7|wands
+sym|A figure on high ground holding off six wands from below
+mean|Standing your ground, defending what matters|Giving up, feeling overwhelmed, being defensive
+love|You do not owe anybody an explanation for who you love. Unless he is wearing sunglasses indoors.|You are defending him to all your friends. Listen to yourself doing it.
+work|Hold your position. You have the hill, and they have an opinion.|You are guarding something nobody wants to take.
+grow|No is a full sentence. It does not need a paragraph and a casserole.|Come down from there. Nobody is attacking. That was the postman.
+>wands-8|Eight of Wands|8|wands
+sym|Eight wands flying across a clear blue sky
+mean|Speed, messages, sudden movement|Delays, crossed wires, rushing
+love|Messages are flying. Read them properly before you fly one back.|You sent that to the wrong person. Not yet. I am warning you.
+work|Everything moves at once this week. Wear comfortable shoes.|The message got lost. So did the one saying the message got lost.
+grow|Go while it is moving. You can be nervous on the way.|You are in a hurry to get to a place you have not chosen.
+>wands-9|Nine of Wands|9|wands
+sym|A bandaged figure leaning on one wand before a fence of eight more
+mean|Resilience, nearly there, one more push|Exhaustion, suspicion, walls up
+love|You have been hurt before, so you are frisking everybody at the door.|Not everyone is him. Some of them are just wearing his cologne.
+work|One more push. You have come too far to be reasonable now.|You are tired and you are guarding the stapler. Go home.
+grow|You are still standing. Crooked, but standing.|You can put the stick down. The fight was in spring.
+>wands-10|Ten of Wands|10|wands
+sym|A bent figure carrying ten heavy wands toward a village
+mean|Burden, too much responsibility, the last mile|Putting the load down, sharing it
+love|You are carrying this relationship, the shopping, and his mother's opinions.|You put it down. Look how far away he is standing from it.
+work|That is ten people's work, and I count one of you.|Give some of it back. Start with the things that were never yours.
+grow|You can be strong and also ask somebody to get the door.|Set it down, darling. The sky stayed up. Did you see that?
+>wands-page|Page of Wands|Page|wands
+sym|A young adventurer studying a tall sprouting wand in the desert
+mean|Enthusiasm, discovery, exciting news|Hesitation, short-lived excitement, a lack of direction
+love|Somebody playful is coming. He has a lot of energy and one good pair of trousers.|They were very excited on Monday. Today is Thursday.
+work|Good news with exclamation marks. Try to enjoy it before you plan it.|Nine hobbies in a cupboard. Open the cupboard, one at a time.
+grow|Try it because it is fun. You do not have to sell it.|You are waiting for a sign. This is a wooden stick with a leaf on it. Good enough.
+>wands-knight|Knight of Wands|Knight|wands
+sym|A knight on a rearing horse in a flame-patterned coat
+mean|Passion, adventure, going for it|Haste, recklessness, hot and cold
+love|Exciting! Tremendous! And gone by the weekend. Know what you are ordering.|Hot and cold, hot and cold. That is a faulty tap, darling, and you are not a plumber.
+work|Be bold today. Regret is mostly a list of emails not sent.|You started four fires to feel warm. Put three of them out.
+grow|Go and have the adventure. Tell one person where you are.|You keep leaving before it gets ordinary. Ordinary is where the good part is.
+>wands-queen|Queen of Wands|Queen|wands
+sym|A queen with a sunflower and a black cat at her feet
+mean|Confidence, warmth, magnetism|Jealousy, insecurity, demanding attention
+love|You walked in and the whole room adjusted. Act like you noticed.|You are comparing yourself to somebody who filters her breakfast.
+work|Lead it your way. Yes, with the laugh. Especially with the laugh.|Somebody is threatened by you. It is making them very polite.
+grow|Wear the loud one.|You have made yourself small so someone else could feel tall. Stand up.
+>wands-king|King of Wands|King|wands
+sym|A king with a blossoming staff, salamanders on his robe
+mean|Vision, leadership, boldness|Arrogance, impatience, big promises
+love|He has big plans, and you are in them. Ask to see the plans.|He has a lot of vision for a man who cannot see the laundry.
+work|Point at the horizon and start walking. They will follow, and they will complain, but they will follow.|Big speech, small print, no budget.
+grow|Act like the person you keep describing.|You are giving orders to a room you forgot to thank.

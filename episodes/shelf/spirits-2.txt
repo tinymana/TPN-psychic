@@ -1,0 +1,19 @@
+kind: spirits
+gag: fees
+
+LINDA (plain; look=up): Wait. Nobody get up. The spirits would like a word.
+* beat 1.2
+LINDA (dry; look=up): A short word, Harold.
+LINDA (plain; look=cam): There is a light on in somebody's car.
+* beat 1
+LINDA (warm): Somebody has been holding on to an apology since the summer. It is not getting any better in the drawer. Send it how it is.
+* beat .8
+LINDA (gossip): One of you is wearing something that belongs to another person, and you are very comfortable, and they know.
+* beat 1
+LINDA (stern; act=point): Drink a glass of water. Not you. You. Yes.
+* beat 1.2
+LINDA (tender): And somebody out there has had a very long day, and they kept it to themselves, because nobody asked. So I am asking. How was your day?
+* beat 2.6
+LINDA (warm): Mm. Well. It is finished now.
+LINDA (dry; look=up): That is nine dollars, Harold.
+LINDA (warm; look=cam; act=wave): Good night, my beautiful people. Deh card don't lie, darling. People do.

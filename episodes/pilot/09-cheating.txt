@@ -1,0 +1,42 @@
+kind: cheating
+viewer: Beverly from Dayton | He says he is on business trips, but he sells hot tubs from a shop. | letter
+spread: redflag
+topic: love
+cards: pentacles-9, wands-4 r, cups-4
+memory: Beverly from Dayton has a partner who sells hot tubs and travels a lot. Nobody was found guilty.
+gag: candle
+
+LINDA (stern; look=cam; act=point): Is he cheating? Now, before we begin. I do not know the man. The cards do not know the man. And nobody is guilty on this show.
+LINDA (gossip): We are only going to look at him sideways.
+* question
+LINDA (plain; look=cards): Beverly, in Dayton, says: He says he is on business trips, but he sells hot tubs from a shop.
+* beat 2.6
+LINDA (suspicious; act=judge): From a shop.
+* beat 1.6
+LINDA (dry): So the shop stays where it is. And the hot tubs stay where they are. And only Gerald is travelling.
+* beat 1.2
+LINDA (plain): You did not tell me his name was Gerald. I am only saying.
+* shuffle 4
+* deal
+LINDA (plain; look=cards): The flag you saw.
+* reveal 1
+LINDA (warm; look=cards; card=1): The Nine of Pentacles. But this is a lovely card. This is a woman in her own garden, with a bird on her hand, not waiting for anybody.
+LINDA (gossip; card=1): So the first flag is not red, Beverly. It is you, having a very nice time while he is away.
+* beat 1.2
+LINDA (plain; look=cards): The flag you painted green.
+* reveal 2
+LINDA (suspicious; look=cards; card=2): Four of Wands, upside down. A party, and the garland has fallen on somebody.
+LINDA (plain; card=2): You said, it is fine. He said, it is fine. Two people, standing under a fallen garland, saying it is fine.
+* candle out
+* beat 1.6
+LINDA (suspicious; look=cam; act=glance): That candle only goes out when somebody lies.
+* beat 1.2
+LINDA (stern): I am not looking at anybody. I am looking at everybody.
+* candle in
+LINDA (plain; look=cards): And your own little flag.
+* reveal 3
+LINDA (dry; look=cards; card=3): Four of Cups. Somebody is holding out a cup to you, and you are looking at the grass.
+LINDA (tender; card=3): Here is what I think, and it is only me. The cards cannot tell you where he goes. But they can see you have already stopped asking. And that is the part that worries me more than the hot tubs.
+LINDA (warm; act=lean): Ask him. In the daytime. With the television off, and nobody holding a knife or a casserole.
+LINDA (stern): It may be a convention. There are hot tub conventions. I looked it up. I was as surprised as you are.
+* clear
