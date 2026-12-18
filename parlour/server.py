@@ -81,6 +81,9 @@ def after(air):
             r = min(spare, key=lambda r: r["last"]); item = {"air": f"sub-{int(time.time() * 10)}", "seg": r["body"]}; QUEUE.insert(0, item); mem.say(f"'{QUEUE[1]['seg']['title']}' isn't recorded yet, so '{r['title']}' goes out first"); return item
         j = next((i for i, q in enumerate(QUEUE) if ready(q["seg"])), None)
         if DONE and j is not None and j < 6: QUEUE.insert(0, QUEUE.pop(j)); return QUEUE[0]
+        # Everything recorded has been on lately. Go round again, longest ago first, rather than sit on a title card. A new part goes in as soon as it's recorded
+        again = [r for r in stand_by() if r["kind"] not in ("opening", "welcome", "spirits") and not r["body"].get("asker")]
+        if DONE and again: r = min(again, key=lambda r: r["last"]); QUEUE.insert(0, {"air": f"again-{int(time.time() * 10)}", "seg": r["body"]}); return QUEUE[0]
         return None
 
 
