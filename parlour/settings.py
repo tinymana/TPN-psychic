@@ -23,11 +23,14 @@ DEFAULT = {
     "web_questions": "",            # address of the website's question box, when it's switched on
 }
 
+# What settings.json said on the first day. A PC keeps its own settings.json, so these would last for good. A value that's still the same as then was never chosen by anyone, and today's is used.
+OLD = {"daily_usd": 2, "readings_usd": 1, "new_segments_per_day": 20, "writer_model": "claude-sonnet-5-5"}
+
 
 def load():
     s = dict(DEFAULT)
     try:
-        with open(os.path.join(ROOT, "settings.json"), encoding="utf-8") as f: s.update({k: v for k, v in json.load(f).items() if k in DEFAULT})
+        with open(os.path.join(ROOT, "settings.json"), encoding="utf-8") as f: s.update({k: v for k, v in json.load(f).items() if k in DEFAULT and (k not in OLD or v != OLD[k])})
     except (OSError, ValueError) as e: print("settings.json could not be read, using the usual settings:", e, flush=True)
     for p in (os.path.join(ROOT, ".env"),):
         try:
