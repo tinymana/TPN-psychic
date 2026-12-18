@@ -50,7 +50,7 @@ def want():
     for s in segs:
         for l in s["lines"]:
             if spoken(l) and (n := voice.name(l)) not in seen: seen.add(n); L.append(l)
-    booth.want(L)
+    kept = {r["id"] for r in mem.segments()}; booth.want(L, {voice.name(l) for q in QUEUE if q["seg"].get("id") not in kept for l in q["seg"]["lines"] if spoken(l)})
 
 
 def give(item):
@@ -178,7 +178,7 @@ def writing_loop():
             if req:
                 r = dict(req[0]); seg = write_one(r["kind"], r["topic"]); mem.do("UPDATE requests SET status=? WHERE n=?", "made" if seg else "failed", r["n"])
                 if seg: insert(seg)
-            elif mem.spent()[1] < S["new_segments_per_day"] and unseen() + (0 if SILENT or not booth.q else 10) < S["buffer_minutes"]: write_one()
+            elif mem.spent()[1] < S["new_segments_per_day"] and (SILENT or len(booth.q) < 60) and unseen() + (0 if SILENT or not booth.q else 10) < S["buffer_minutes"]: write_one()
             writer.STATE["note"] = ""
         except writer.Broke as e: writer.STATE["note"] = str(e); wait = 600
         except Exception as e: writer.STATE["note"] = str(e)[:200]; mem.say(f"The writers' room stopped for a minute. {str(e)[:160]}"); wait = 120
